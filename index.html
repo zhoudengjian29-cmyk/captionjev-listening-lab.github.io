@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171f42"><title>CaptionJev · 音频决策试听室</title><meta name="description" content="听真实录音，看 CaptionJev 如何判断说话人数、语气、环境与音频推理题。逐题展示原始提问、全部候选概率及参考答案。"><link rel="stylesheet" href="./style.css"><script defer src="./examples-data.js"></script><script defer src="./lab.js"></script></head>
+<body><a class="skip" href="#lab">跳到试听题库</a>
+<header><div class="wrap bar"><a class="brand" href="#top" aria-label="CaptionJev 首页"><i aria-hidden="true">ı╿ı</i> CaptionJev</a><nav aria-label="导航"><a href="#lab">试听题库</a><a href="#readout">如何读概率</a><a href="./examples.md" download>下载题册</a></nav></div></header>
+<main id="top"><section class="hero"><div class="wrap lead"><div><p class="kicker">CAPTIONJEV / AUDIO DECISIONS</p><h1>听见声音，<br><em>作出判断。</em></h1><p class="intro">谁在说话？重读哪个词？录音里发生了什么？给 CaptionJev 一段或多段音频，再给它一个问题，就能读出每个候选答案的概率。</p><a class="primary" href="#lab">进入试听室</a></div><aside class="feature"><div class="featuretop"><span>推荐试听</span><span id="featuredTime"></span></div><h2>三段录音，几位说话人？</h2><div class="waves" id="waves" aria-label="三段原始音频的波形"></div><div class="featurebottom"><button id="playFeatured" class="play">▷ 连续试听</button><button id="openFeatured" class="textbtn">看模型判断</button></div><span id="playStatus" class="screenreader" aria-live="polite"></span></aside></div></section>
+<section id="lab" class="wrap room"><div class="titleline"><div><p class="kicker dark">LISTENING ROOM</p><h2>试听题库</h2></div><p id="summary"></p></div>
+<div class="layout"><aside class="shelf"><label for="suite">选择能力类别</label><select id="suite"></select><div class="menu" id="menu" role="group" aria-label="选择示例"></div></aside>
+<article class="card" id="detail" aria-live="polite" aria-atomic="false">
+<div class="cardhead"><span id="kind"></span><span id="length"></span></div><h3 id="title"></h3><p id="question"></p><div id="clips"></div>
+<div class="resulthead"><h4>模型如何回答</h4><span>候选内概率</span></div><div id="scores"></div>
+<details id="exact"><summary>查看模型收到的完整题面</summary><pre id="prompt"></pre></details><div class="credit" id="credit"></div>
+</article></div></section>
+<section class="guide" id="readout"><div class="wrap explain"><div><p class="kicker dark">READING THE OUTPUT</p><h2>如何读概率</h2></div><div><p><strong>先听，再对照。</strong>多段录音按模型接收的顺序排列。对话题可以同时包含历史文字与当前语音，展开完整题面就能看到每个音频占位符的位置。</p><p><strong>同一道题的候选概率合计为 100%。</strong>模型选取概率最高的一项；参考答案来自题目标注，另行标明。比如 52% 对 48% 意味着两个候选的分数接近。</p><p>此页展示已记录的逐题结果，并选取了答对的示例。示例上的概率与整个测试集的准确率是不同指标。</p></div></div></section></main>
+<footer><div class="wrap bar"><span class="brand">CaptionJev</span><a href="./examples.md" download>试听题册 · Markdown</a></div></footer><noscript>请启用 JavaScript，或打开 <a href="./examples.md">文字版试听题册</a>。</noscript></body></html>
