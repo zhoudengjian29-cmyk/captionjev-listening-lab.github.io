@@ -187,6 +187,7 @@ function changeSelection(interval) {
 }
 
 function positionAt(seconds) {
+  invalidateStart();
   audio.currentTime = Math.min(Math.max(seconds, 0), sample.duration);
   highlight(audio.currentTime, true);
   syncPicture(true);
@@ -197,8 +198,8 @@ function syncPicture(force = false) {
   if (byId('picture').hidden || !video.readyState || video.error) return;
   const position = Math.min(audio.currentTime, video.duration);
   const drift = Math.abs(video.currentTime - position);
-  if (force || (!video.seeking && drift > 0.12)) video.currentTime = position;
-  if (audio.paused || audio.ended || audio.readyState < 3 || position >= video.duration) {
+  if ((force && drift > 0.045) || (!video.seeking && drift > 0.12)) video.currentTime = position;
+  if (positioning || audio.paused || audio.ended || audio.readyState < 3 || position >= video.duration) {
     video.pause();
     return;
   }
@@ -260,15 +261,52 @@ byId('expand').onclick = event => {
   event.currentTarget.setAttribute('aria-label', large ? '还原画面' : '放大画面');
 };
 
-async function play() {
-  try {
+let playRevision=0;
+let positioning=false;
+function invalidateStart(){
+  playRevision++;
+  positioning=false;
+}
+function cue(el,signal){
+  if((el.readyState>=3&&!el.seeking)||el.error)return Promise.resolve();
+  return new Promise(resolve=>{
+    const ready=()=>{
+      if(!signal.aborted && !el.error && (el.seeking||el.readyState<3))return;
+      resolve();
+    };
+    for(const evt of ['seeked','canplay','error'])el.addEventListener(evt,ready,{signal});
+    signal.addEventListener('abort',ready,{once:true});
+    ready();
+  });
+}
+async function play(){
+  const request=++playRevision;
+  const useVideo=!byId('picture').hidden && !video.error;
+  if(useVideo&&audio.paused){
+    // Decode the requested frame before starting either clock. Fall back
+    // to the audio-only player if the picture cannot be fetched promptly.
+    positioning=true;
+    if(video.readyState && !video.seeking && Math.abs(video.currentTime-audio.currentTime)>0.05)
+      video.currentTime=Math.min(audio.currentTime,video.duration);
+    const ctl=new AbortController();
+    const limit=setTimeout(()=>ctl.abort(),1500);
+    try {
+      await Promise.all([cue(video,ctl.signal),cue(audio,ctl.signal)]);
+    }finally{clearTimeout(limit);ctl.abort()}
+    if(request!==playRevision)return;
+    positioning=false;
+  }
+  try{
+    if(useVideo&&video.readyState>=2&&!byId('picture').hidden)video.play().catch(()=>{});
     await audio.play();
-  } catch (error) {
-    if (error.name !== 'AbortError') byId('notice').textContent = '播放未能开始，请重新点击播放或下载音频。';
+  }catch(error){
+    if(request===playRevision && error.name!=='AbortError'){
+      video.pause();byId('notice').textContent='播放未能开始，请重新点击播放或下载音频。';
+    }
   }
 }
-
 function playInterval(start, end, origin) {
+  audio.pause();video.pause();
   changeSelection({start, end:Math.min(end, sample.duration), origin});
   positionAt(start);
   play();
@@ -297,6 +335,7 @@ function animate() {
 }
 
 function toggle() {
+  if(positioning){invalidateStart();return;}
   if (!audio.paused) return audio.pause();
   if (selected && (audio.currentTime >= selected.end - 0.001 || audio.currentTime < selected.start)) {
     positionAt(selected.start);
@@ -319,9 +358,9 @@ audio.onpause = () => {
   byId('toggle').setAttribute('aria-label', '播放');
 };
 audio.ontimeupdate = updateTime;
-audio.onplaying = () => syncPicture(true);
+audio.onplaying = () => syncPicture();
 audio.onwaiting = () => video.pause();
-audio.onseeked = () => syncPicture(true);
+audio.onseeked = () => syncPicture();
 audio.onratechange = () => { video.playbackRate = audio.playbackRate; };
 audio.onended = () => {
   if (repeatEnabled()) {
@@ -448,6 +487,7 @@ byId('entities').onclick=()=>{
 };
 
 function loadSample() {
+  invalidateStart();
   const id = location.hash.slice(1);
   key = Object.hasOwn(samples, id) ? id : 'V2';
   sample = samples[key];
