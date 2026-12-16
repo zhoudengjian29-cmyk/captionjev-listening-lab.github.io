@@ -10,7 +10,7 @@ let showPicture = true;
 let framePending = false;
 const seek = byId('seek');
 const groups = [
-  ['视听联合描述', ['V2','V1']],
+  ['视听联合描述', ['V3','V2','V1']],
   ['OmniCapBench · 盲听', ['O4', 'O3']],
   ['LongCapBench', ['L1', 'L2']],
   ['官方标签错配', ['O1', 'O2']]
@@ -133,13 +133,15 @@ function drawWave() {
   }
   const ticks = byId('ticks');
   ticks.replaceChildren();
-  const spacing = [1,2,3,4,5,10].find(n => n * width / sample.duration >= 65) || 10;
+  const spacing = [1,2,3,4,5,10,15,20,30,45,60].find(n => n * width / sample.duration >= 65) || 60;
   function tick(t, label) {
     const mark = node('span', label);
     mark.style.left = t / sample.duration * 100 + '%';
     ticks.append(mark);
   }
-  for (let t = 0; t < sample.duration - 0.8 * spacing; t += spacing) tick(t, t + 's');
+  for (let t = 0; t < sample.duration; t += spacing) {
+    if (!t || (sample.duration - t) * width / sample.duration >= 64) tick(t, t + 's');
+  }
   tick(sample.duration, sample.duration.toFixed(2) + 's');
 }
 
@@ -223,6 +225,8 @@ function setPictureVisibility() {
 
 function loadPicture() {
   video.pause();
+  if (sample.poster) video.poster = sample.poster;
+  else video.removeAttribute('poster');
   video.removeAttribute('src');
   video.load();
   player.classList.remove('large');
@@ -426,7 +430,7 @@ byId('compare').onclick = () => {
     if(key==='O1') links.append(link(evidence.url.replace('000012.mp4','000100.mp4'),'交叉样本 000100 ↗'));
     body.append(d,links,node('p','现有证据不能确定具体错配环节。保留原标签，复核前不计入准确率。'));
   }
-  if(sample.av)body.append(node('p','时间以片头为零点。标签摘述用于并排阅读，子镜头和声音的原文可在左栏展开。数值用于定位片段，不能用这两例估计整体表现。'));
+  if(sample.av)body.append(node('p','时间以片头为零点。标签摘述用于并排阅读，子镜头和声音的原文可在左栏展开。数值用于定位片段，不能用这几例估计整体表现。'));
   showDialog(key + ' · ' + sample.title, body);
 };
 
@@ -489,7 +493,7 @@ byId('entities').onclick=()=>{
 function loadSample() {
   invalidateStart();
   const id = location.hash.slice(1);
-  key = Object.hasOwn(samples, id) ? id : 'V2';
+  key = Object.hasOwn(samples, id) ? id : 'V3';
   sample = samples[key];
   view = 'both';
   if(window.avReview.audit[key])Object.assign(sample,window.avReview.audit[key]);

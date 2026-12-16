@@ -1,0 +1,898 @@
+{
+  "duration_sec": 87.818,
+  "duration_bucket": "1-3min",
+  "num_shots": 14,
+  "num_events": 14,
+  "num_main_characters": 3,
+  "num_main_scenes": 4,
+  "shots_per_min": 9.57,
+  "events_per_min": 9.57,
+  "persons_per_min": 2.05,
+  "scenes_per_min": 2.73,
+  "category_l1": "Science & Technology",
+  "category_l2": "Software & App",
+  "dataset": "LLaVA-Video-178K",
+  "shot_time": [
+    [
+      0.0,
+      3.37
+    ],
+    [
+      3.37,
+      17.35
+    ],
+    [
+      17.35,
+      20.02
+    ],
+    [
+      20.02,
+      21.62
+    ],
+    [
+      21.62,
+      24.22
+    ],
+    [
+      24.22,
+      30.06
+    ],
+    [
+      30.06,
+      33.5
+    ],
+    [
+      33.5,
+      35.17
+    ],
+    [
+      35.17,
+      36.0
+    ],
+    [
+      36.0,
+      40.94
+    ],
+    [
+      40.94,
+      46.71
+    ],
+    [
+      46.71,
+      62.2
+    ],
+    [
+      62.2,
+      72.14
+    ],
+    [
+      72.14,
+      87.75
+    ]
+  ],
+  "mtss_caption": {
+    "references": [
+      {
+        "ref_id": "PERSON_1",
+        "type": "person",
+        "semantic_description": "The unseen male narrator providing the Portuguese voiceover for the video.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "An unseen male narrator who provides the voiceover explanation in Portuguese throughout the tutorial. His physical appearance is not visible, as the video consists entirely of animated logos, title graphics, and screen recordings of different image editing software interfaces.",
+            "timestamp": ""
+          },
+          "attributes": {
+            "clothing": "none",
+            "hairstyle": "none",
+            "accessories": "none"
+          }
+        }
+      },
+      {
+        "ref_id": "SCENE_1",
+        "type": "scene",
+        "semantic_description": "The digital screen interface displaying various image editing software interfaces and a title card.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A computer screen environment showing the user interfaces of multiple image editing programs, specifically PhotoScape, Paint.NET, Fotor for Desktop, Pixlr, and GIMP. The scene includes software toolbars, drop-down menus, adjustment dialog boxes, and various sample photographs—such as a Yoshi toy, an Iron Man action figure, colorful pasta, a baby, a landscape, and a smiling man—being manipulated on the digital canvas, preceded by a title graphic for 'Baixaki'.",
+            "timestamp": ""
+          },
+          "attributes": {}
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "DIALOGUE_1",
+        "type": "dialogue",
+        "time_range": [
+          0.8,
+          2.7
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "Cinco programas para editar imagens.",
+          "description": "An unseen male narrator introduces the video's topic, 'five programs for editing images', in Portuguese. His tone is clear, upbeat, and professional, delivered at a normal speaking pace."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_2",
+        "type": "dialogue",
+        "time_range": [
+          4.0,
+          16.8
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "O queridinho da galera quando o assunto é criar montagens com fotos. No Photoscape, você seleciona as suas favoritas, escolhe os modelos prontos oferecidos pelo programa e tá resolvido. Uma combinação perfeita com os seus melhores momentos.",
+          "description": "The narrator explains the features of PhotoScape in a conversational, enthusiastic, and informative tone in Portuguese, maintaining a steady pace while screen recordings demonstrate dragging images into collage templates."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_3",
+        "type": "dialogue",
+        "time_range": [
+          18.2,
+          32.8
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "É tanto recurso bom que a gente mal acredita que o Paint.net é gratuito. Todos os recursos essenciais para você editar e manipular as suas imagens estão aqui. Trabalhe com camadas, realize correções e até crie ilustrações do zero com a ajuda desse programa.",
+          "description": "The narrator details the capabilities of Paint.NET, expressing amazement at its robust editing and manipulation features despite being free. His tone remains enthusiastic and explanatory, with clear Portuguese pronunciation."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_4",
+        "type": "dialogue",
+        "time_range": [
+          34.2,
+          47.0
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "Um editor de imagens repleto de funções para você deixar suas fotografias ainda mais bonitas. O Fotor for Desktop conta com uma série de efeitos e filtros para você aplicar nas fotografias e compartilhar nas redes sociais.",
+          "description": "The narration introduces Fotor For Desktop in a steady, promotional tone, emphasizing that the software enhances photo quality by applying various artistic filters and effects to landscape and portrait images, making them more suitable for use on social media."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_5",
+        "type": "dialogue",
+        "time_range": [
+          48.8,
+          61.5
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "O Pixlr traz as principais funcionalidades do Photoshop para um serviço completamente online e todo traduzido para o português. Ajustes, filtros, camadas e muitas outras ferramentas disponíveis a qualquer momento e em qualquer lugar.",
+          "description": "The narrator introduces Pixlr, likening its core functionalities to Photoshop. His tone is informative and reassuring, emphasizing that it is a fully online service, accessible anywhere, and fully translated into Portuguese."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_6",
+        "type": "dialogue",
+        "time_range": [
+          63.2,
+          71.5
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "Apontado como uma das melhores alternativas gratuitas ao Photoshop, o já clássico GIMP reúne uma série de recursos ideais tanto para uso caseiro quanto profissional.",
+          "description": "The narrator begins introducing GIMP in a professional and somewhat authoritative tone, confirming the software's reputation as a powerful free alternative. Additionally, he demonstrates the process of adjusting color tone and saturation on a landscape photo."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_7",
+        "type": "dialogue",
+        "time_range": [
+          72.2,
+          82.2
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "Se você quer clarear os dentes ou esconder uma espinha, por exemplo, vale a pena usar o GIMP. Ou quem sabe investir em algum tratamento estético? Não, não, melhor ficar com o GIMP mesmo.",
+          "description": "The narrator provides practical image editing examples using GIMP, such as whitening teeth or hiding a pimple. His tone shifts from informative to playfully comedic as he jokes about opting for the software over actual aesthetic treatments."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_8",
+        "type": "dialogue",
+        "time_range": [
+          83.0,
+          87.5
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "Para mais dicas de programas e tutoriais, fique ligado no Baixaki e no Tecmundo.",
+          "description": "The narrator concludes the video with a standard outro and call to action over a credits screen. His tone is upbeat, final, and encouraging, signing off professionally."
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot_id": "shot_1",
+        "time_range": [
+          0.0,
+          3.4
+        ],
+        "shot_transfer": "Opening shot revealing an animated logo and title sequence in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              0.0,
+              3.4
+            ],
+            "sub_shot_content": "[SCENE_1], a digital interface environment with a plain white background."
+          },
+          {
+            "sub_shot_time": [
+              0.0,
+              0.5
+            ],
+            "sub_shot_content": "An animated logo for Baixaki, featuring a blue stylized 'B' shape over green and orange swooshes, appears in the center of the white screen."
+          },
+          {
+            "sub_shot_time": [
+              0.5,
+              1.5
+            ],
+            "sub_shot_content": "When the blue \"Baixaki\" text appears next to the logo, a bright green title banner slides in from below."
+          },
+          {
+            "sub_shot_time": [
+              0.6,
+              1.0
+            ],
+            "sub_shot_content": "White text reading '5 programas para editar imagens' fades in and becomes clearly visible on the green banner."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_1"
+        ],
+        "references_in_shot": [
+          "SCENE_1",
+          "PERSON_1"
+        ]
+      },
+      {
+        "shot_id": "shot_2",
+        "time_range": [
+          3.4,
+          17.3
+        ],
+        "shot_transfer": "Hard cut to the PhotoScape software interface in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              3.4,
+              17.3
+            ],
+            "sub_shot_content": "[SCENE_1], a digital workspace showing the PhotoScape interface, featuring a file directory on the left and a blank three-panel collage grid in the center."
+          },
+          {
+            "sub_shot_time": [
+              5.5,
+              6.8
+            ],
+            "sub_shot_content": "The mouse cursor drags a thumbnail image of a green Yoshi toy from the left panel and drops it into the top right section of the grid."
+          },
+          {
+            "sub_shot_time": [
+              7.3,
+              7.7
+            ],
+            "sub_shot_content": "The mouse cursor drags a photo of a man in a gas mask and a stuffed zebra into the top left section."
+          },
+          {
+            "sub_shot_time": [
+              7.7,
+              9.5
+            ],
+            "sub_shot_content": "The cursor drags a photo featuring a large 3D \"NZN\" logo to the bottom area of the collage grid."
+          },
+          {
+            "sub_shot_time": [
+              9.2,
+              12.3
+            ],
+            "sub_shot_content": "The cursor resizes and adjusts the positions of the photos within the grid, dragging their corners to fit the layout."
+          },
+          {
+            "sub_shot_time": [
+              14.2,
+              17.3
+            ],
+            "sub_shot_content": "A transition occurs within the interface, changing the central display to a single photo of an Iron Man action figure standing among green plants."
+          },
+          {
+            "sub_shot_time": [
+              13.8,
+              17.3
+            ],
+            "sub_shot_content": "Click the drop-down menu labeled \"Início\" in the left sidebar, select a red football-themed template named \"Soccer 01\", and the template is immediately applied to the Iron Man photo."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_2"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_3",
+        "time_range": [
+          17.3,
+          20.0
+        ],
+        "shot_transfer": "Hard cut to the Paint.NET interface in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              17.3,
+              20.0
+            ],
+            "sub_shot_content": "[SCENE_1], the Paint.NET software interface is displayed, featuring a vibrant, close-up macro photograph of multi-colored, shell-shaped pasta."
+          },
+          {
+            "sub_shot_time": [
+              17.3,
+              20.0
+            ],
+            "sub_shot_content": "Using the lasso tool, the cursor draws a precise, animated dashed selection outline around a specific yellow piece of pasta in the center of the image."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_3"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_4",
+        "time_range": [
+          20.0,
+          21.6
+        ],
+        "shot_transfer": "Hard cut to a dialog box appearing over the pasta image in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              20.0,
+              21.6
+            ],
+            "sub_shot_content": "[SCENE_1], a 'Desfoque gaussiano' (Gaussian Blur) dialog box appears centrally overlaid on the pasta image."
+          },
+          {
+            "sub_shot_time": [
+              20.0,
+              21.6
+            ],
+            "sub_shot_content": "Drag the \"Raio\" slider in the dialog box to the right, causing the unselected areas of the pasta image to become noticeably blurred, while the selected yellow pasta portion remains clear and sharp."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_3"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_5",
+        "time_range": [
+          21.6,
+          24.2
+        ],
+        "shot_transfer": "Hard cut to another dialog box over the pasta image in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              21.6,
+              24.2
+            ],
+            "sub_shot_content": "[SCENE_1], a new dialog box titled 'Pintura a óleo' (Oil Painting) is now visible over the pasta image."
+          },
+          {
+            "sub_shot_time": [
+              21.6,
+              23.5
+            ],
+            "sub_shot_content": "The cursor adjusts the 'Tamanho do pincel' slider, which applies a stylized oil painting texture to the unselected portions of the image."
+          },
+          {
+            "sub_shot_time": [
+              23.5,
+              24.2
+            ],
+            "sub_shot_content": "The cursor hovers over the 'OK' button but does not click, leaving the preview active without confirming the change."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_3"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_6",
+        "time_range": [
+          24.2,
+          30.1
+        ],
+        "shot_transfer": "Hard cut to a new image of colorful donuts in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              24.2,
+              30.1
+            ],
+            "sub_shot_content": "In [SCENE_1], the Paint.NET interface displays a colorful photo of ring-shaped candies covered in powdered sugar, with the \"Hue/Saturation\" dialog box in the center of the screen."
+          },
+          {
+            "sub_shot_time": [
+              24.2,
+              27.4
+            ],
+            "sub_shot_content": "The cursor moves to the \"Saturation\" slider to enhance the brightness of the colors, then to the \"Hue\" slider."
+          },
+          {
+            "sub_shot_time": [
+              27.9,
+              30.1
+            ],
+            "sub_shot_content": "Dragging the \"Hue\" slider causes the color of the candy to change dramatically across the color spectrum, shifting from purple to orange."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_3"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_7",
+        "time_range": [
+          30.1,
+          33.3
+        ],
+        "shot_transfer": "Hard cut to a portrait photo of a baby in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              30.1,
+              33.3
+            ],
+            "sub_shot_content": "In [SCENE_1], the Paint.NET interface displays a close-up portrait of a curly-haired child drinking water through a straw, with the \"Soften Image\" dialog box open."
+          },
+          {
+            "sub_shot_time": [
+              30.1,
+              33.3
+            ],
+            "sub_shot_content": "The cursor adjusts the 'Suavização' (Softening) slider in the dialog box, visibly smoothing the texture of the child's skin in the photograph."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_3"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_8",
+        "time_range": [
+          33.4,
+          35.1
+        ],
+        "shot_transfer": "Hard cut to the Fotor for Desktop interface in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              33.4,
+              35.1
+            ],
+            "sub_shot_content": "[SCENE_1], the Fotor for Desktop interface is displayed, showing a photograph of two men indoors; one man in the foreground wears glasses and waves, while the other stands behind him holding a camera bag."
+          },
+          {
+            "sub_shot_time": [
+              33.4,
+              35.1
+            ],
+            "sub_shot_content": "The interface remains static, with the photo of the two men centered on the canvas and tool panels visible on the right."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_4"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_9",
+        "time_range": [
+          35.1,
+          36.0
+        ],
+        "shot_transfer": "Continuous shot within [SCENE_1] showing the same Fotor interface.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              35.1,
+              36.0
+            ],
+            "sub_shot_content": "[SCENE_1], the Fotor interface with the photo of the two men remains on screen."
+          },
+          {
+            "sub_shot_time": [
+              35.1,
+              36.0
+            ],
+            "sub_shot_content": "The mouse cursor moves over the icons in the right-side tool panel, hovering briefly over the 'Effect' and 'Frame' options."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_4"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_10",
+        "time_range": [
+          36.0,
+          40.9
+        ],
+        "shot_transfer": "Continuous shot within [SCENE_1] as the user interacts with the Fotor interface.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              36.0,
+              40.9
+            ],
+            "sub_shot_content": "[SCENE_1], the Fotor interface continues to display the photo of the two men."
+          },
+          {
+            "sub_shot_time": [
+              36.0,
+              37.5
+            ],
+            "sub_shot_content": "The mouse cursor clicks on the 'Scenes' tab in the right panel, then moves up and clicks on the 'Crop' tool icon."
+          },
+          {
+            "sub_shot_time": [
+              37.5,
+              38.0
+            ],
+            "sub_shot_content": "A rectangular crop grid with corner handles appears overlaid on the photograph."
+          },
+          {
+            "sub_shot_time": [
+              38.0,
+              40.9
+            ],
+            "sub_shot_content": "The cursor clicks and drags the corner handles of the crop grid to reframe the image, focusing more tightly on the subjects."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_4"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_11",
+        "time_range": [
+          40.9,
+          47.5
+        ],
+        "shot_transfer": "The consecutive shots in [SCENE_1] show that the main image gradually fades out, replaced by a photograph of a yellow building.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              40.9,
+              47.5
+            ],
+            "sub_shot_content": "[SCENE_1], the Fotor interface now shows a landscape photograph of a large, classical-style yellow building surrounded by a field of flowers."
+          },
+          {
+            "sub_shot_time": [
+              40.9,
+              43.8
+            ],
+            "sub_shot_content": "The cursor navigates to the 'Lomo' category in the effects panel and clicks on the 'Sepia Glow' and 'Lomo Life' filter thumbnails, applying them sequentially to the image."
+          },
+          {
+            "sub_shot_time": [
+              43.7,
+              45.0
+            ],
+            "sub_shot_content": "The cursor scrolls down the effects panel on the right, revealing more filter categories including 'Vintage'."
+          },
+          {
+            "sub_shot_time": [
+              45.0,
+              47.5
+            ],
+            "sub_shot_content": "The cursor clicks on 'Childhood' and then '40cent' filters within the 'Vintage' category, dramatically giving the image an aged, warm, and faded appearance."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_4"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_12",
+        "time_range": [
+          47.5,
+          62.4
+        ],
+        "shot_transfer": "Hard cut to the Pixlr interface in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              47.5,
+              62.4
+            ],
+            "sub_shot_content": "[SCENE_1], the dark grey Pixlr interface is shown displaying a tranquil nature photo of tall orange flowers bordering a calm river."
+          },
+          {
+            "sub_shot_time": [
+              48.7,
+              52.2
+            ],
+            "sub_shot_content": "The cursor moves to the top menu bar, clicking on 'Filter' to reveal a drop-down list of image adjustment options."
+          },
+          {
+            "sub_shot_time": [
+              52.2,
+              55.6
+            ],
+            "sub_shot_content": "The cursor selects 'Tilt-shift...', opening a dialog box where it adjusts the 'Focus point' and 'Focus location' sliders, applying a distinct blur to the top and bottom edges of the image."
+          },
+          {
+            "sub_shot_time": [
+              55.6,
+              62.4
+            ],
+            "sub_shot_content": "Selecting \"Color Balance...\" will open a new dialog box. The cursor will adjust the offset sliders for \"Red,\" \"Green,\" and \"Blue,\" allowing the photo to appear warmer and more green in tone."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_5"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_13",
+        "time_range": [
+          62.4,
+          72.1
+        ],
+        "shot_transfer": "Hard cut to the GIMP interface in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              62.4,
+              72.1
+            ],
+            "sub_shot_content": "In [SCENE_1], the GIMP interface is visible, displaying a stunning beach landscape photo framed by thick tree branches."
+          },
+          {
+            "sub_shot_time": [
+              62.4,
+              65.0
+            ],
+            "sub_shot_content": "An 'Ajustar equilíbrio de cores' (Adjust Color Balance) dialog box is active in the upper left; the cursor drags the 'Ciano / Vermelho' and 'Magenta / Verde' sliders, shifting the sky to a deeper purple hue."
+          },
+          {
+            "sub_shot_time": [
+              65.0,
+              72.1
+            ],
+            "sub_shot_content": "The cursor adjusted the \"Amarelo / Azul\" slider, further highlighting the dramatic cool tones of the beach photos."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_6"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_14",
+        "time_range": [
+          72.1,
+          87.7
+        ],
+        "shot_transfer": "Hard cut within [SCENE_1] to a portrait photo in the GIMP interface.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              72.1,
+              87.7
+            ],
+            "sub_shot_content": "[SCENE_1], the GIMP interface now displays a close-up portrait of a smiling man with a beard and headphones, making a 'rock on' hand gesture."
+          },
+          {
+            "sub_shot_time": [
+              72.1,
+              87.7
+            ],
+            "sub_shot_content": "The man in the photo has his index and pinky fingers extended in a hand gesture while smiling broadly at the camera."
+          },
+          {
+            "sub_shot_time": [
+              72.1,
+              77.0
+            ],
+            "sub_shot_content": "A pre-made selection around the man's teeth is instantly brightened, significantly whitening them."
+          },
+          {
+            "sub_shot_time": [
+              77.1,
+              87.7
+            ],
+            "sub_shot_content": "The cursor, using a circular healing or clone tool, hovers over a pimple on the man's left cheek, clicks it, and seamlessly removes the blemish, blending it with the surrounding skin."
+          },
+          {
+            "sub_shot_time": [
+              82.7,
+              87.7
+            ],
+            "sub_shot_content": "A subtitle bar appears on the left side of the screen, displaying the Baixaki logo and production credits, partially obscuring the GIMP interface."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_7",
+          "DIALOGUE_8"
+        ],
+        "references_in_shot": [
+          "SCENE_1"
+        ]
+      }
+    ],
+    "shot_time": [
+      [
+        0.0,
+        3.37
+      ],
+      [
+        3.37,
+        17.35
+      ],
+      [
+        17.35,
+        20.02
+      ],
+      [
+        20.02,
+        21.62
+      ],
+      [
+        21.62,
+        24.22
+      ],
+      [
+        24.22,
+        30.06
+      ],
+      [
+        30.06,
+        33.5
+      ],
+      [
+        33.5,
+        35.17
+      ],
+      [
+        35.17,
+        36.0
+      ],
+      [
+        36.0,
+        40.94
+      ],
+      [
+        40.94,
+        46.71
+      ],
+      [
+        46.71,
+        62.2
+      ],
+      [
+        62.2,
+        72.14
+      ],
+      [
+        72.14,
+        87.75
+      ]
+    ]
+  },
+  "source_video_path": "LLaVA-Video-178K/1_2_m_youtube_v0_1/liwei_youtube_videos/videos/youtube_video_2024/ytb_2Kv38E28RKM.mp4",
+  "video_path": "test/videos/000561.mp4"
+}
