@@ -1,0 +1,47 @@
+{
+  "source": "eval.jsonl",
+  "line_1based": 12,
+  "metadata_line_1based": 12,
+  "video_path": "test/videos/000012.mp4",
+  "source_video_path": "LLaVA-Video-178K/0_30_s_academic_v0_1/academic_source/youcook2/225/cwsDQ7M5OTI/split_4.mp4",
+  "duration_sec": 15.015,
+  "events": [
+    {
+      "event_id": "DIALOGUE_1",
+      "type": "dialogue",
+      "time_range": [
+        0.0,
+        4.0
+      ],
+      "content": {
+        "speaker": "an off-screen female narrator",
+        "line": "seeds. And mix everything well with your hands.",
+        "description": "An off-screen female narrator provides an instructional voiceover in English, delivering the recipe steps with a clear, friendly, and encouraging tone at a moderate, steady pace."
+      }
+    },
+    {
+      "event_id": "SFX_1",
+      "type": "sfx",
+      "time_range": [
+        1.8,
+        14.0
+      ],
+      "content": {
+        "description": "Continuous food preparation sounds, primarily featuring wet, squishing, and mixing noises as raw meat and vegetables are tossed by hand, followed by the crisp crinkling and stretching sounds of plastic wrap being pulled tightly over a glass bowl."
+      }
+    },
+    {
+      "event_id": "DIALOGUE_2",
+      "type": "dialogue",
+      "time_range": [
+        12.0,
+        14.0
+      ],
+      "content": {
+        "speaker": "an off-screen female narrator",
+        "line": "This is your easy marin",
+        "description": "The off-screen female narrator continues her instructional voiceover in English, speaking in a bright, cheerful, and clear tone at a normal pace as she introduces the prepared dish."
+      }
+    }
+  ]
+}

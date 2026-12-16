@@ -1,0 +1,34 @@
+{
+  "source": "eval.jsonl",
+  "line_1based": 208,
+  "metadata_line_1based": 208,
+  "video_path": "test/videos/000208.mp4",
+  "source_video_path": "Tarsier2-Recap/ActivityNet/videos/v_ShozMaLUS20.mp4",
+  "duration_sec": 14.071,
+  "events": [
+    {
+      "event_id": "SFX_1",
+      "type": "sfx",
+      "time_range": [
+        0.5,
+        13.5
+      ],
+      "content": {
+        "description": "The repetitive, rhythmic scraping and rustling sounds of a metal rake's tines being forcefully dragged across bare dirt, patchy grass, and dry, fallen leaves."
+      }
+    },
+    {
+      "event_id": "DIALOGUE_1",
+      "type": "dialogue",
+      "time_range": [
+        5.0,
+        12.5
+      ],
+      "content": {
+        "speaker": "An unseen male",
+        "line": "The old man. He's raking. The old man. It's gonna be on YouTube.",
+        "description": "An unseen male behind the camera speaks in English, providing live commentary on [PERSON_1]'s actions. He speaks at a slow pace with an amused, slightly mocking tone, chuckling softly midway through and again at the end of his remarks."
+      }
+    }
+  ]
+}

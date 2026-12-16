@@ -1,0 +1,60 @@
+{
+  "source": "eval.jsonl",
+  "line_1based": 26,
+  "metadata_line_1based": 26,
+  "video_path": "test/videos/000026.mp4",
+  "source_video_path": "LLaVA-Video-178K/0_30_s_academic_v0_1/academic_source/youcook2/418/nzH74JoLMPI/split_0.mp4",
+  "duration_sec": 20.0,
+  "events": [
+    {
+      "event_id": "DIALOGUE_1",
+      "type": "dialogue",
+      "time_range": [
+        0.0,
+        3.0
+      ],
+      "content": {
+        "speaker": "PERSON_1",
+        "line": "Store-bought peppers work really well, too.",
+        "description": "A female narrator speaks in a clear, friendly, and instructional tone while [PERSON_1]'s hands smooth a sheet of aluminum foil onto [OBJECT_2]."
+      }
+    },
+    {
+      "event_id": "DIALOGUE_2",
+      "type": "dialogue",
+      "time_range": [
+        4.0,
+        6.5
+      ],
+      "content": {
+        "speaker": "PERSON_1",
+        "line": "To speed things up, we cut the peppers into large, flat pieces.",
+        "description": "The narrator explains the preparation method as [PERSON_1] uses [OBJECT_3] to slice the top off one of the whole red bell peppers ([OBJECT_1]) on [OBJECT_4]."
+      }
+    },
+    {
+      "event_id": "SFX_1",
+      "type": "sfx",
+      "time_range": [
+        5.5,
+        14.5
+      ],
+      "content": {
+        "description": "The crisp, crunching sounds of a sharp knife slicing through fresh bell peppers, followed by the firm, dull thuds of the heavy blade striking a hard cutting board."
+      }
+    },
+    {
+      "event_id": "DIALOGUE_3",
+      "type": "dialogue",
+      "time_range": [
+        15.0,
+        18.0
+      ],
+      "content": {
+        "speaker": "PERSON_1",
+        "line": "Then we place them skin-side up on a baking sheet.",
+        "description": "The narrator gives the final instruction as [PERSON_1]'s hands arrange the cleaned pepper pieces ([OBJECT_1]) skin-side-up in neat rows on the foil-lined [OBJECT_2]."
+      }
+    }
+  ]
+}

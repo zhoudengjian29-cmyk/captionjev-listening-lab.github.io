@@ -1,0 +1,47 @@
+{
+  "source": "eval.jsonl",
+  "line_1based": 14,
+  "metadata_line_1based": 14,
+  "video_path": "test/videos/000014.mp4",
+  "source_video_path": "LLaVA-Video-178K/0_30_s_youtube_v0_1/liwei_youtube_videos/videos/youtube_video_2024/ytb_5qotm1sIIQI.mp4",
+  "duration_sec": 24.427,
+  "events": [
+    {
+      "event_id": "DIALOGUE_1",
+      "type": "dialogue",
+      "time_range": [
+        0.0,
+        23.5
+      ],
+      "content": {
+        "speaker": "PERSON_2",
+        "line": "Following breaking news out of the city of Industry, bystanders catch incredible video of suspects fleeing a jewelry store after a smash and grab robbery in the Puente Hills Mall. It happened around 4:15 this afternoon. You can see in this video at least four suspects were involved. Deputies are still investigating this smash and grab robbery at this hour. We'll bring the latest details as they come in.",
+        "description": "[PERSON_2] reported breaking news. Her tone was professional, serious, and informative, perfectly in line with the style of news broadcasting. She spoke at a steady and rhythmic pace. Starting at 3.6 seconds, her voice became the narration for the mobile phone footage showing the mall lobby."
+      }
+    },
+    {
+      "event_id": "SFX_1",
+      "type": "sfx",
+      "time_range": [
+        3.0,
+        4.5
+      ],
+      "content": {
+        "description": "A rapid, synthesized whooshing and digital swooshing sound effect that accompanies the dynamic 'BREAKING NEWS' visual transition graphic, creating a sense of urgency."
+      }
+    },
+    {
+      "event_id": "DIALOGUE_2",
+      "type": "dialogue",
+      "time_range": [
+        23.8,
+        24.5
+      ],
+      "content": {
+        "speaker": "PERSON_1",
+        "line": "Now",
+        "description": "[PERSON_1], who is currently off-screen, begins to speak to take over the broadcast, uttering a single word just before the video concludes."
+      }
+    }
+  ]
+}
