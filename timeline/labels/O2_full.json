@@ -1,0 +1,547 @@
+{
+  "duration_sec": 20.0,
+  "duration_bucket": "<1min",
+  "num_shots": 6,
+  "num_events": 4,
+  "num_main_characters": 1,
+  "num_main_scenes": 1,
+  "shots_per_min": 18.0,
+  "events_per_min": 12.0,
+  "persons_per_min": 3.0,
+  "scenes_per_min": 3.0,
+  "category_l1": "Howto & Style",
+  "category_l2": "Cooking & Recipe",
+  "dataset": "LLaVA-Video-178K",
+  "shot_time": [
+    [
+      0.0,
+      4.12
+    ],
+    [
+      4.12,
+      5.2
+    ],
+    [
+      5.2,
+      9.84
+    ],
+    [
+      9.84,
+      12.64
+    ],
+    [
+      12.64,
+      14.36
+    ],
+    [
+      14.36,
+      20.0
+    ]
+  ],
+  "mtss_caption": {
+    "references": [
+      {
+        "ref_id": "PERSON_1",
+        "type": "person",
+        "semantic_description": "The person preparing the red bell peppers and narrating the instructional video.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "Only the hands, forearms, and lower body of a person wearing a black shirt are visible. This person has fair skin, and there are thirteen small dark moles on both arms.",
+            "timestamp": "0.5"
+          },
+          "attributes": {
+            "clothing": "black top",
+            "hairstyle": "unknown",
+            "accessories": "none"
+          }
+        }
+      },
+      {
+        "ref_id": "OBJECT_1",
+        "type": "object",
+        "semantic_description": "The red bell peppers being prepared for cooking.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "Initially shown as two bright red, plump, whole bell peppers with green stems. They are subsequently sliced into large, flat pieces, with their inner white membranes and seeds removed.",
+            "timestamp": "4.5"
+          },
+          "attributes": {}
+        }
+      },
+      {
+        "ref_id": "OBJECT_2",
+        "type": "object",
+        "semantic_description": "The baking sheet used to hold the prepared peppers.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A rectangular metal baking sheet with raised rims, lined with a crinkled sheet of shiny aluminum foil that is folded over its edges.",
+            "timestamp": "0.5"
+          },
+          "attributes": {}
+        }
+      },
+      {
+        "ref_id": "OBJECT_3",
+        "type": "object",
+        "semantic_description": "The knife used to chop the peppers.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A large chef's knife featuring a wide, silver stainless steel blade and a black handle secured by three visible silver rivets.",
+            "timestamp": "5.5"
+          },
+          "attributes": {}
+        }
+      },
+      {
+        "ref_id": "OBJECT_4",
+        "type": "object",
+        "semantic_description": "The cutting board used as a surface for chopping.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A large, rectangular white cutting board with dark grey rubberized borders along its top and bottom edges.",
+            "timestamp": "10.5"
+          },
+          "attributes": {}
+        }
+      },
+      {
+        "ref_id": "SCENE_1",
+        "type": "scene",
+        "semantic_description": "The kitchen workspace where the food preparation is taking place.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A kitchen workspace featuring a light wood-grain countertop against a light green background wall. A black appliance is partially visible on the left, and a purple box of aluminum foil sits on the right side of the counter.",
+            "timestamp": ""
+          },
+          "attributes": {}
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "DIALOGUE_1",
+        "type": "dialogue",
+        "time_range": [
+          0.0,
+          3.0
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "Store-bought peppers work really well, too.",
+          "description": "A female narrator speaks in a clear, friendly, and instructional tone while [PERSON_1]'s hands smooth a sheet of aluminum foil onto [OBJECT_2]."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_2",
+        "type": "dialogue",
+        "time_range": [
+          4.0,
+          6.5
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "To speed things up, we cut the peppers into large, flat pieces.",
+          "description": "The narrator explains the preparation method as [PERSON_1] uses [OBJECT_3] to slice the top off one of the whole red bell peppers ([OBJECT_1]) on [OBJECT_4]."
+        }
+      },
+      {
+        "event_id": "SFX_1",
+        "type": "sfx",
+        "time_range": [
+          5.5,
+          14.5
+        ],
+        "content": {
+          "description": "The crisp, crunching sounds of a sharp knife slicing through fresh bell peppers, followed by the firm, dull thuds of the heavy blade striking a hard cutting board."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_3",
+        "type": "dialogue",
+        "time_range": [
+          15.0,
+          18.0
+        ],
+        "content": {
+          "speaker": "PERSON_1",
+          "line": "Then we place them skin-side up on a baking sheet.",
+          "description": "The narrator gives the final instruction as [PERSON_1]'s hands arrange the cleaned pepper pieces ([OBJECT_1]) skin-side-up in neat rows on the foil-lined [OBJECT_2]."
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot_id": "shot_1",
+        "time_range": [
+          0.0,
+          4.12
+        ],
+        "shot_transfer": "Opening shot revealing [PERSON_1]'s hands adjusting aluminum foil on [OBJECT_2] in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              0.0,
+              4.12
+            ],
+            "sub_shot_content": "[SCENE_1], a high-angle medium close-up shot of a kitchen counter with a light wood surface."
+          },
+          {
+            "sub_shot_time": [
+              0.0,
+              1.0
+            ],
+            "sub_shot_content": "[PERSON_1] uses both hands to press and smooth the shiny, crinkled aluminum foil onto the surface of [OBJECT_2]."
+          },
+          {
+            "sub_shot_time": [
+              1.0,
+              2.0
+            ],
+            "sub_shot_content": "[PERSON_1] folds the top edge of the foil tightly over the rim of [OBJECT_2]."
+          },
+          {
+            "sub_shot_time": [
+              2.0,
+              2.5
+            ],
+            "sub_shot_content": "[PERSON_1] folds the left edge of the foil over the rim of [OBJECT_2]."
+          },
+          {
+            "sub_shot_time": [
+              2.5,
+              3.2
+            ],
+            "sub_shot_content": "[PERSON_1] folds the bottom edge of the foil over the rim of [OBJECT_2]."
+          },
+          {
+            "sub_shot_time": [
+              3.2,
+              4.1
+            ],
+            "sub_shot_content": "[PERSON_1] folds the right edge of the foil over the rim of [OBJECT_2], completing the lining process."
+          }
+        ],
+        "camera": {
+          "shot_type": "medium close-up",
+          "angle": "high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_2",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_2",
+        "time_range": [
+          4.12,
+          5.2
+        ],
+        "shot_transfer": "Hard cut to a closer view of [PERSON_1] placing two whole red bell peppers on a cutting board in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              4.12,
+              5.2
+            ],
+            "sub_shot_content": "[SCENE_1], a high-angle medium close-up focusing on a white cutting board ([OBJECT_4])."
+          },
+          {
+            "sub_shot_time": [
+              4.12,
+              4.5
+            ],
+            "sub_shot_content": "[PERSON_1] holds two whole, bright red bell peppers ([OBJECT_1]) with both hands above [OBJECT_4]."
+          },
+          {
+            "sub_shot_time": [
+              4.5,
+              4.8
+            ],
+            "sub_shot_content": "[PERSON_1] places the two whole red bell peppers ([OBJECT_1]) upright onto [OBJECT_4]."
+          },
+          {
+            "sub_shot_time": [
+              4.8,
+              5.2
+            ],
+            "sub_shot_content": "[PERSON_1] removes their hands from [OBJECT_1], leaving the peppers resting side-by-side on [OBJECT_4]."
+          }
+        ],
+        "camera": {
+          "shot_type": "medium close-up",
+          "angle": "high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_2"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "OBJECT_4",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_3",
+        "time_range": [
+          5.2,
+          9.84
+        ],
+        "shot_transfer": "Hard cut to a slightly wider view as [PERSON_1] begins cutting the peppers.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              5.2,
+              9.84
+            ],
+            "sub_shot_content": "[SCENE_1], a high-angle medium shot of the cutting board area where food preparation takes place."
+          },
+          {
+            "sub_shot_time": [
+              5.2,
+              5.5
+            ],
+            "sub_shot_content": "[PERSON_1] holds the left pepper ([OBJECT_1]) steady with their left hand and positions [OBJECT_3] with their right hand."
+          },
+          {
+            "sub_shot_time": [
+              5.5,
+              5.8
+            ],
+            "sub_shot_content": "[PERSON_1] slices horizontally through the top of the left pepper ([OBJECT_1]), removing the stem cap using [OBJECT_3]."
+          },
+          {
+            "sub_shot_time": [
+              5.8,
+              7.8
+            ],
+            "sub_shot_content": "[PERSON_1] cuts the first pepper ([OBJECT_1]) vertically into several large flat pieces with [OBJECT_3]."
+          },
+          {
+            "sub_shot_time": [
+              7.8,
+              9.0
+            ],
+            "sub_shot_content": "[PERSON_1] repeats the process, cutting the second pepper ([OBJECT_1]) into similar large pieces with [OBJECT_3]."
+          },
+          {
+            "sub_shot_time": [
+              9.0,
+              9.8
+            ],
+            "sub_shot_content": "The freshly cut pieces of [OBJECT_1] rest scattered on [OBJECT_4] as [PERSON_1] briefly pauses their chopping motion."
+          }
+        ],
+        "camera": {
+          "shot_type": "medium shot",
+          "angle": "high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_2",
+          "SFX_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "OBJECT_3",
+          "OBJECT_4",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_4",
+        "time_range": [
+          9.84,
+          12.64
+        ],
+        "shot_transfer": "Hard cut to a closer, slightly rotated angle showing [PERSON_1] removing the core from the pepper pieces.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              9.84,
+              12.64
+            ],
+            "sub_shot_content": "[SCENE_1], a high-angle close-up focusing on the pepper pieces scattered on the cutting board."
+          },
+          {
+            "sub_shot_time": [
+              9.84,
+              10.5
+            ],
+            "sub_shot_content": "[PERSON_1] uses [OBJECT_3] to slice away the inner white membrane and seeds from a flat piece of [OBJECT_1]."
+          },
+          {
+            "sub_shot_time": [
+              10.5,
+              11.5
+            ],
+            "sub_shot_content": "[PERSON_1] holds another piece of [OBJECT_1] and carefully trims off the remaining membrane and seeds with [OBJECT_3]."
+          },
+          {
+            "sub_shot_time": [
+              11.5,
+              12.5
+            ],
+            "sub_shot_content": "[PERSON_1] trims the membrane from a third piece of [OBJECT_1], ensuring all pieces are clean."
+          }
+        ],
+        "camera": {
+          "shot_type": "close-up",
+          "angle": "high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "SFX_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "OBJECT_3",
+          "OBJECT_4",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_5",
+        "time_range": [
+          12.64,
+          14.36
+        ],
+        "shot_transfer": "Hard cut to a wider shot showing the cutting board next to the foil-lined baking sheet.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              12.64,
+              14.36
+            ],
+            "sub_shot_content": "[SCENE_1], a high-angle medium shot showing both [OBJECT_4] with the prepared peppers and the edge of [OBJECT_2]."
+          },
+          {
+            "sub_shot_time": [
+              12.64,
+              13.5
+            ],
+            "sub_shot_content": "[PERSON_1] gathers several trimmed pieces of [OBJECT_1] into a pile with their right hand."
+          },
+          {
+            "sub_shot_time": [
+              13.5,
+              14.3
+            ],
+            "sub_shot_content": "[PERSON_1] lifts the gathered pieces of [OBJECT_1] from [OBJECT_4] and moves them towards the right edge of the frame, preparing to transfer them."
+          }
+        ],
+        "camera": {
+          "shot_type": "medium shot",
+          "angle": "high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "SFX_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "OBJECT_2",
+          "OBJECT_4",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_6",
+        "time_range": [
+          14.36,
+          20.0
+        ],
+        "shot_transfer": "Hard cut to a close-up of the baking sheet as [PERSON_1] arranges the pepper pieces.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              14.36,
+              20.0
+            ],
+            "sub_shot_content": "[SCENE_1], a high-angle close-up focusing directly on the foil-lined [OBJECT_2]."
+          },
+          {
+            "sub_shot_time": [
+              14.36,
+              15.0
+            ],
+            "sub_shot_content": "[PERSON_1]'s right hand enters the frame holding a piece of [OBJECT_1] and places it skin-side up on [OBJECT_2]."
+          },
+          {
+            "sub_shot_time": [
+              15.0,
+              18.0
+            ],
+            "sub_shot_content": "[PERSON_1] uses both hands to methodically arrange the remaining pieces of [OBJECT_1] in neat rows on [OBJECT_2], ensuring they do not overlap."
+          },
+          {
+            "sub_shot_time": [
+              18.0,
+              19.0
+            ],
+            "sub_shot_content": "[PERSON_1] places the last small piece of [OBJECT_1] onto the lower section of [OBJECT_2]."
+          },
+          {
+            "sub_shot_time": [
+              19.0,
+              20.0
+            ],
+            "sub_shot_content": "The fully arranged pieces of [OBJECT_1] sit stationary on [OBJECT_2] as [PERSON_1]'s hands exit the frame."
+          }
+        ],
+        "camera": {
+          "shot_type": "close-up",
+          "angle": "high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "SFX_1",
+          "DIALOGUE_3"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "OBJECT_2",
+          "SCENE_1"
+        ]
+      }
+    ],
+    "shot_time": [
+      [
+        0.0,
+        4.12
+      ],
+      [
+        4.12,
+        5.2
+      ],
+      [
+        5.2,
+        9.84
+      ],
+      [
+        9.84,
+        12.64
+      ],
+      [
+        12.64,
+        14.36
+      ],
+      [
+        14.36,
+        20.0
+      ]
+    ]
+  },
+  "source_video_path": "LLaVA-Video-178K/0_30_s_academic_v0_1/academic_source/youcook2/418/nzH74JoLMPI/split_0.mp4",
+  "video_path": "test/videos/000026.mp4"
+}

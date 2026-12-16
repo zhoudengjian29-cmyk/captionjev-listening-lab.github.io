@@ -1,0 +1,420 @@
+{
+  "duration_sec": 20.187,
+  "duration_bucket": "<1min",
+  "num_shots": 5,
+  "num_events": 4,
+  "num_main_characters": 2,
+  "num_main_scenes": 2,
+  "shots_per_min": 14.86,
+  "events_per_min": 11.89,
+  "persons_per_min": 5.94,
+  "scenes_per_min": 5.94,
+  "category_l1": "Sports",
+  "category_l2": "Motorsport",
+  "dataset": "Tarsier2-Recap",
+  "shot_time": [
+    [
+      0.0,
+      7.54
+    ],
+    [
+      7.54,
+      8.88
+    ],
+    [
+      8.88,
+      10.11
+    ],
+    [
+      10.11,
+      20.15
+    ],
+    [
+      20.15,
+      20.19
+    ]
+  ],
+  "mtss_caption": {
+    "references": [
+      {
+        "ref_id": "PERSON_1",
+        "type": "person",
+        "semantic_description": "A track official at the outdoor race track.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "An adult male track official standing near the finish line of an outdoor track. He is wearing a bright yellow short-sleeved t-shirt and dark greyish-blue trousers, holding a checkered flag in his right hand.",
+            "timestamp": "6.5"
+          },
+          "attributes": {
+            "clothing": "Bright yellow short-sleeved shirt and dark greyish-blue trousers",
+            "hairstyle": "Short dark hair",
+            "accessories": "Checkered flag"
+          }
+        }
+      },
+      {
+        "ref_id": "PERSON_2",
+        "type": "person",
+        "semantic_description": "The driver who is ejected from the vehicle during the outdoor crash.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A driver involved in a car accident is thrown out of a kart and rolls along the asphalt road. The person is wearing a dark-colored jacket and pants, and the pants are clearly visible as they roll beside a yellow safety barrier.",
+            "timestamp": "8.0"
+          },
+          "attributes": {
+            "clothing": "Dark top and dark shorts",
+            "hairstyle": "Covered by helmet",
+            "accessories": "Black helmet"
+          }
+        }
+      },
+      {
+        "ref_id": "PERSON_3",
+        "type": "person",
+        "semantic_description": "A driver arriving at the pit area of an indoor go-kart facility.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A driver seated inside an indoor go-kart. The person is wearing a black full-face helmet and a black racing jacket with white text reading 'teamsport.co.uk' clearly visible across the back.",
+            "timestamp": "19.0"
+          },
+          "attributes": {
+            "clothing": "Black racing jacket with white text and dark trousers",
+            "hairstyle": "Covered by helmet",
+            "accessories": "Full-face black helmet"
+          }
+        }
+      },
+      {
+        "ref_id": "OBJECT_1",
+        "type": "object",
+        "semantic_description": "The go-kart driven by PERSON_3 at the indoor track.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A black indoor go-kart with orange accents and a red curved line design on the side. The white number 14 is printed on its side panel.",
+            "timestamp": "19.0"
+          },
+          "attributes": {}
+        }
+      },
+      {
+        "ref_id": "SCENE_1",
+        "type": "scene",
+        "semantic_description": "An outdoor paved go-kart race track after recent rain.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "An outdoor asphalt go-kart track marked with large water puddles reflecting the sky. The course layout is defined by orange traffic cones alongside bright yellow and pink safety barriers. Red-roofed buildings, parked vehicles, and rolling green hills are visible in the background.",
+            "timestamp": ""
+          },
+          "attributes": {}
+        }
+      },
+      {
+        "ref_id": "SCENE_2",
+        "type": "scene",
+        "semantic_description": "An indoor go-kart track situated inside an industrial building.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A spacious indoor go-kart track housed in a warehouse-style building with exposed red steel framing and a glossy concrete floor. The driving lanes are bordered by connected dark and orange safety barriers, with multiple black karts parked or moving near the track edge.",
+            "timestamp": ""
+          },
+          "attributes": {}
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "DIALOGUE_1",
+        "type": "dialogue",
+        "time_range": [
+          0.0,
+          5.5
+        ],
+        "content": {
+          "speaker": "unseen male commentators",
+          "line": "We may have a battle over the lead here. There we go, they're coming up with the checkered flag in the hand of our starter Joe. Look at this.",
+          "description": "Two unseen male commentators provide fast-paced narration for an outdoor go-kart race, their voices rising in excitement as the competitors approach the finish line."
+        }
+      },
+      {
+        "event_id": "SFX_1",
+        "type": "sfx",
+        "time_range": [
+          5.0,
+          10.0
+        ],
+        "content": {
+          "description": "The loud, high-pitched buzzing of small go-kart engines accelerating, followed abruptly by a harsh metallic scrape, a sharp impact, and heavy tumbling thuds as a kart violently crashes into the track's safety barriers."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_2",
+        "type": "dialogue",
+        "time_range": [
+          6.5,
+          9.5
+        ],
+        "content": {
+          "speaker": "unseen spectators",
+          "line": "Oh! Oh!",
+          "description": "Multiple unseen individuals exclaiming loudly in sudden shock and alarm, reacting immediately to the visible go-kart crash on the outdoor track."
+        }
+      },
+      {
+        "event_id": "SFX_2",
+        "type": "sfx",
+        "time_range": [
+          10.0,
+          19.5
+        ],
+        "content": {
+          "description": "The echoing, high-pitched mechanical whine of an indoor go-kart moving across a glossy concrete floor, culminating in a sharp, prolonged squeal of rubber tires as the kart brakes aggressively and skids to a sudden stop."
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot_id": "shot_1",
+        "time_range": [
+          0.0,
+          7.5
+        ],
+        "shot_transfer": "Opening shot revealing an outdoor go-kart track in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              0.0,
+              7.5
+            ],
+            "sub_shot_content": "[SCENE_1], a wide shot of a wet outdoor asphalt go-kart track featuring large reflecting puddles, a prominent white curved line on the ground, orange traffic cones, and bright yellow safety barriers, with red-roofed buildings and rolling green hills in the background."
+          },
+          {
+            "sub_shot_time": [
+              0.0,
+              3.3
+            ],
+            "sub_shot_content": "A person wearing a grey shirt and dark shorts walks away from the camera along a thick white curved line painted on the wet asphalt, while another person in an orange shirt stands near a parked ATV on the right."
+          },
+          {
+            "sub_shot_time": [
+              3.3,
+              6.0
+            ],
+            "sub_shot_content": "The camera steadily pans to the left, following the curved white line and the layout of the track, revealing more orange traffic cones and the wet surface reflecting the sky."
+          },
+          {
+            "sub_shot_time": [
+              6.0,
+              7.5
+            ],
+            "sub_shot_content": "[PERSON_1] comes into view from the left side of the frame. He stands beside the track, wearing a bright yellow shirt and dark gray-blue pants."
+          },
+          {
+            "sub_shot_time": [
+              6.5,
+              7.5
+            ],
+            "sub_shot_content": "[PERSON_1] stands still on the wet asphalt, holding a checkered flag vertically in their right hand."
+          },
+          {
+            "sub_shot_time": [
+              6.5,
+              7.5
+            ],
+            "sub_shot_content": "A cluster of low-riding go-karts speeds rapidly into the frame from the right side, racing closely together towards the line of yellow and pink safety barriers."
+          }
+        ],
+        "camera": {
+          "shot_type": "wide_shot",
+          "angle": "eye level",
+          "movement": "pan"
+        },
+        "active_events": [
+          "DIALOGUE_1",
+          "SFX_1",
+          "DIALOGUE_2"
+        ],
+        "references_in_shot": [
+          "SCENE_1",
+          "PERSON_1"
+        ]
+      },
+      {
+        "shot_id": "shot_2",
+        "time_range": [
+          7.5,
+          8.8
+        ],
+        "shot_transfer": "Continuous shot with the camera rapidly panning left to follow the crashing karts.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              7.5,
+              8.8
+            ],
+            "sub_shot_content": "[SCENE_1], wide shot characterized by significant motion blur as the camera whips rapidly to the left to follow the fast-moving karts."
+          },
+          {
+            "sub_shot_time": [
+              7.5,
+              8.8
+            ],
+            "sub_shot_content": "Multiple go-karts violently collide with the yellow and pink safety barriers, forcefully displacing the barriers and causing them to slide across the asphalt."
+          },
+          {
+            "sub_shot_time": [
+              8.1,
+              8.8
+            ],
+            "sub_shot_content": "[PERSON_2] is violently ejected forward from their go-kart, tumbling head-over-heels aggressively across the paved surface past the scattering safety barriers."
+          }
+        ],
+        "camera": {
+          "shot_type": "wide_shot",
+          "angle": "eye level",
+          "movement": "rapid pan left"
+        },
+        "active_events": [
+          "SFX_1",
+          "DIALOGUE_2"
+        ],
+        "references_in_shot": [
+          "SCENE_1",
+          "PERSON_2"
+        ]
+      },
+      {
+        "shot_id": "shot_3",
+        "time_range": [
+          8.8,
+          10.1
+        ],
+        "shot_transfer": "Hard cut to a different, wider angle of the crash aftermath in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              8.8,
+              10.1
+            ],
+            "sub_shot_content": "[SCENE_1], static wide shot from a slightly elevated angle showing the chaotic aftermath of the crash on the track, with red-roofed buildings and parked vehicles clearly visible in the background."
+          },
+          {
+            "sub_shot_time": [
+              8.8,
+              10.1
+            ],
+            "sub_shot_content": "[PERSON_2] continues to roll and slide near the yellow safety barrier."
+          },
+          {
+            "sub_shot_time": [
+              9.2,
+              10.1
+            ],
+            "sub_shot_content": "Another driver appears from the right side and quickly passes by the collision scene."
+          }
+        ],
+        "camera": {
+          "shot_type": "wide_shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "SFX_1",
+          "DIALOGUE_2"
+        ],
+        "references_in_shot": [
+          "SCENE_1",
+          "PERSON_2"
+        ]
+      },
+      {
+        "shot_id": "shot_4",
+        "time_range": [
+          10.1,
+          20.1
+        ],
+        "shot_transfer": "Hard cut from the outdoor track to an indoor go-kart facility in [SCENE_2].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              10.1,
+              20.1
+            ],
+            "sub_shot_content": "[SCENE_2], static wide to medium shot of a glossy concrete floor inside an industrial building, with several dark parked go-karts lined up in the foreground on the left."
+          },
+          {
+            "sub_shot_time": [
+              10.1,
+              10.6
+            ],
+            "sub_shot_content": "The indoor track lane bordered by safety barriers remains temporarily empty of moving vehicles, with the glossy floor reflecting the ambient light."
+          },
+          {
+            "sub_shot_time": [
+              10.6,
+              13.5
+            ],
+            "sub_shot_content": "[OBJECT_1], driven by [PERSON_3], appears from the far right background, accelerating smoothly and driving rapidly towards the camera along the glossy track."
+          },
+          {
+            "sub_shot_time": [
+              13.5,
+              15.8
+            ],
+            "sub_shot_content": "[OBJECT_1] brakes sharply, its wheels locking up and causing the kart to skid sideways and rotate slightly left across the glossy concrete floor."
+          },
+          {
+            "sub_shot_time": [
+              15.8,
+              19.0
+            ],
+            "sub_shot_content": "[OBJECT_1] slides to a complete halt directly behind and alongside the line of parked go-karts on the left side of the frame."
+          },
+          {
+            "sub_shot_time": [
+              19.0,
+              20.1
+            ],
+            "sub_shot_content": "[PERSON_3], wearing a black helmet and a racing jacket, sits motionless inside [OBJECT_1], turning his head back and raising his right thumb."
+          }
+        ],
+        "camera": {
+          "shot_type": "wide_shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "SFX_2"
+        ],
+        "references_in_shot": [
+          "SCENE_2",
+          "OBJECT_1",
+          "PERSON_3"
+        ]
+      }
+    ],
+    "shot_time": [
+      [
+        0.0,
+        7.54
+      ],
+      [
+        7.54,
+        8.88
+      ],
+      [
+        8.88,
+        10.11
+      ],
+      [
+        10.11,
+        20.15
+      ],
+      [
+        20.15,
+        20.19
+      ]
+    ]
+  },
+  "source_video_path": "Tarsier2-Recap/Oops/videos/Kart Krashes - Go Karts and Soap Box Fails _ FailArmy (November 2018)51.mp4",
+  "video_path": "test/videos/000457.mp4"
+}

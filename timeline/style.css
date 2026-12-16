@@ -219,3 +219,48 @@ th{background:#eef4f5;white-space:nowrap}
  .withVideo:not(.large) .clock{font-size:14px}
  .withVideo:not(.large) .dim{font-size:10px}
 }
+
+.switchrow,#views{display:flex;align-items:center;gap:8px}
+.switchrow{justify-content:space-between;margin:-2px 0 14px;flex-wrap:wrap}
+#views{gap:3px;background:#e4ebee;padding:4px;border-radius:10px}
+#views button{padding:6px 14px;border-radius:7px;color:#445d69;font-size:14px;white-space:nowrap}
+#views button[aria-pressed=true]{color:#00685c;background:white;box-shadow:0 1px 4px #13314118;font-weight:650}
+#entities{font-size:14px}
+#menu h3{padding-top:13px;padding-bottom:5px}
+.sample{padding-top:9px;padding-bottom:9px}
+nav{max-height:calc(100vh - 30px);overflow:auto;scrollbar-width:thin}
+#modalBody{overflow-wrap:anywhere}
+#modalBody a{font-weight:550}
+#modalBody .evidence{padding:12px;background:#f1f5f6;border-radius:9px;font:12px/1.6 var(--mono);margin-top:14px}
+.event .medium{display:inline-flex;align-items:center;border:1px solid #cedee5;border-radius:6px;font-size:11px;line-height:20px;padding:0 6px;color:#435b70;background:#f4f8fb}
+.event .medium.sound{color:#785017;background:#fff8e8;border-color:#eedeb6}
+.avmode .lanes,.avmode .laneNames{grid-template-rows:33px 33px}
+.avmode .laneNames{line-height:33px}
+.avmode .lane button.sonic{background:repeating-linear-gradient(120deg,var(--bar),var(--bar) 4px,#fff9 4px,#fff9 6px)}
+.avmode .lane button{border-radius:3px}
+#modalBody .entityPair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#modalBody .entityPair div{background:#f2f7f8;border-radius:12px;padding:4px 16px 16px}
+#modalBody .entityPair div+div{background:#f6f4ff}
+#modalBody .entityPair h3{font-size:16px}
+#modalBody .entityPair p{margin-top:10px}
+#modalBody .entityPair small{display:block;font:11px/1.5 var(--mono);color:#526876}
+#modalBody .entityPair+p{margin-top:12px}
+#modalBody .proof{margin:12px 0;padding:10px 15px;border-left:3px solid #ce8d2f;background:#fff9ed}
+#modalBody .proof a{margin-right:12px}
+.finding button{flex-shrink:0}
+@media(max-width:880px){nav{overflow:visible;max-height:none}}
+@media(max-width:640px){
+ .switchrow{gap:6px;margin-bottom:11px}
+ #views{gap:0;padding:3px}#views button{font-size:12px;padding:5px 6px}#entities{font-size:12px}
+ #modalBody .entityPair{grid-template-columns:1fr}
+ .listTools{gap:8px}
+ .actions{flex-wrap:wrap;gap:12px}
+}
+
+@media(max-width:350px){
+ .transport,.withVideo:not(.large) .transport{gap:3px}
+ .withVideo:not(.large) .clock,.clock{font-size:13px;margin-left:0}
+ .light,#speed{padding:4px}
+ #speed{width:52px}
+ .dim{font-size:10px}
+}

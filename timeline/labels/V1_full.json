@@ -1,0 +1,346 @@
+{
+  "duration_sec": 15.023,
+  "duration_bucket": "<1min",
+  "num_shots": 5,
+  "num_events": 3,
+  "num_main_characters": 2,
+  "num_main_scenes": 1,
+  "shots_per_min": 19.97,
+  "events_per_min": 11.98,
+  "persons_per_min": 7.99,
+  "scenes_per_min": 3.99,
+  "category_l1": "Entertainment",
+  "category_l2": "Celebrity & Pop Culture",
+  "dataset": "LLaVA-Video-178K",
+  "shot_time": [
+    [
+      0.0,
+      3.0
+    ],
+    [
+      3.0,
+      6.0
+    ],
+    [
+      6.0,
+      9.0
+    ],
+    [
+      9.0,
+      12.0
+    ],
+    [
+      12.0,
+      14.97
+    ]
+  ],
+  "mtss_caption": {
+    "references": [
+      {
+        "ref_id": "PERSON_1",
+        "type": "person",
+        "semantic_description": "A male actor attending a red carpet premiere.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A young adult Caucasian male with short, slightly wavy dark brown hair. He is clean-shaven and has a fair complexion. He is wearing a formal black double-breasted suit jacket over a crisp white dress shirt, paired with a slim black tie and matching black dress trousers. He wears polished black dress shoes.",
+            "timestamp": "0.5"
+          },
+          "attributes": {
+            "clothing": "Black double-breasted suit, white shirt, black tie, black trousers.",
+            "hairstyle": "Short, slightly wavy dark brown hair.",
+            "accessories": "none"
+          }
+        }
+      },
+      {
+        "ref_id": "PERSON_2",
+        "type": "person",
+        "semantic_description": "A female actress attending a red carpet premiere.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A tall and slender young woman is dressed in a distinctive khaki dress featuring black, shiny spiderweb patterns on a nude-colored faux leather background. The sleeveless dress has thin shoulder straps and a deep V-neck, with a high slit on the left side. Her long black hair is braided into intricate cornrows that fall below her waist. She completes the look with black high heels with thin straps.",
+            "timestamp": "12.5"
+          },
+          "attributes": {
+            "clothing": "Sheer spider-web patterned plunging gown with a high slit.",
+            "hairstyle": "Long braided hair in cornrows.",
+            "accessories": "Stud earrings."
+          }
+        }
+      },
+      {
+        "ref_id": "SCENE_1",
+        "type": "scene",
+        "semantic_description": "A step-and-repeat backdrop at a red carpet movie premiere.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A typical red-carpet event scene. The ground is covered with a vibrant red carpet. In the background is a white backdrop with a repeating pattern, prominently displaying the words \"SONY,\" \"MARVEL STUDIOS,\" and the film title \"SPIDER-MAN NO WAY HOME\" in bold red and blue fonts.",
+            "timestamp": ""
+          },
+          "attributes": {}
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "MUSIC_1",
+        "type": "music",
+        "time_range": [
+          0.0,
+          14.7
+        ],
+        "content": {
+          "speaker": "an unseen young male singer",
+          "line": "Ooh, some things you just can't refuse. She wanna ride me like a cruise. And I'm not tryna lose. Then you're left in the dust, unless",
+          "description": "A melodic hip-hop track with a prominent bassline and trap-style beat plays continuously. The vocalist delivers the lyrics with smooth, rhythmic, and slightly auto-tuned phrasing, creating a relaxed yet confident and atmospheric mood throughout the clip."
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot_id": "shot_1",
+        "time_range": [
+          0.0,
+          3.0
+        ],
+        "shot_transfer": "Opening shot revealing [PERSON_1] and [PERSON_2] posing on the red carpet in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              0.0,
+              3.0
+            ],
+            "sub_shot_content": "[SCENE_1] is a static full-body photograph taken against the backdrop of the premiere of \"SPIDER-MAN: NO WAY HOME\"."
+          },
+          {
+            "sub_shot_time": [
+              0.0,
+              1.5
+            ],
+            "sub_shot_content": "[PERSON_1] and [PERSON_2] stand side by side, facing the camera, with [PERSON_1]'s right hand in his pocket."
+          },
+          {
+            "sub_shot_time": [
+              1.5,
+              3.0
+            ],
+            "sub_shot_content": "[PERSON_1] rests his right arm behind [PERSON_2]'s waist, while [PERSON_2] stands tall with her left arm positioned behind her back."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "MUSIC_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "PERSON_2",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_2",
+        "time_range": [
+          3.0,
+          6.0
+        ],
+        "shot_transfer": "Hard cut to a new static image of [PERSON_1] and [PERSON_2] in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              3.0,
+              6.0
+            ],
+            "sub_shot_content": "[SCENE_1], a static full-body shot showing the pair in a different pose."
+          },
+          {
+            "sub_shot_time": [
+              3.0,
+              4.5
+            ],
+            "sub_shot_content": "[PERSON_2] turns her head to look warmly at [PERSON_1] with a wide smile, while [PERSON_1] continues to smile directly at the cameras."
+          },
+          {
+            "sub_shot_time": [
+              4.5,
+              6.0
+            ],
+            "sub_shot_content": "[PERSON_2] gently places her left hand on [PERSON_1]'s torso."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "MUSIC_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "PERSON_2",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_3",
+        "time_range": [
+          6.0,
+          9.0
+        ],
+        "shot_transfer": "Hard cut to a vertical split-screen showing two different images of [PERSON_1] and [PERSON_2].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              6.0,
+              9.0
+            ],
+            "sub_shot_content": "A vertical split-screen layout displays two distinct full-body photos side-by-side."
+          },
+          {
+            "sub_shot_time": [
+              6.0,
+              7.5
+            ],
+            "sub_shot_content": "In the left panel, [PERSON_2] turns around and touches [PERSON_1]'s torso with his left hand, smiling at him affectionately, while [PERSON_1] wears a bright smile on his face."
+          },
+          {
+            "sub_shot_time": [
+              7.5,
+              9.0
+            ],
+            "sub_shot_content": "In the right panel, both [PERSON_1] and [PERSON_2] are posed facing straight forward, mirroring the opening shot composition."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "MUSIC_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "PERSON_2",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_4",
+        "time_range": [
+          9.0,
+          12.0
+        ],
+        "shot_transfer": "Hard cut to another split-screen view showing close-ups of [PERSON_1] and [PERSON_2].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              9.0,
+              12.0
+            ],
+            "sub_shot_content": "A horizontal split-screen view displays two medium close-up photos stacked vertically against the [SCENE_1] backdrop."
+          },
+          {
+            "sub_shot_time": [
+              9.0,
+              10.5
+            ],
+            "sub_shot_content": "In the top panel, [PERSON_1] and [PERSON_2] are captured laughing joyfully, turning their heads to face one another."
+          },
+          {
+            "sub_shot_time": [
+              10.5,
+              12.0
+            ],
+            "sub_shot_content": "In the bottom panel, [PERSON_1] and [PERSON_2] gaze directly into each other's eyes, sharing a genuine, warm smile."
+          }
+        ],
+        "camera": {
+          "shot_type": "close-up",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "MUSIC_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "PERSON_2",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_5",
+        "time_range": [
+          12.0,
+          14.97
+        ],
+        "shot_transfer": "Hard cut back to a full-body static image of [PERSON_1] and [PERSON_2] in [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              12.0,
+              14.97
+            ],
+            "sub_shot_content": "[SCENE_1], a static full-body shot returning to the initial pose configuration."
+          },
+          {
+            "sub_shot_time": [
+              12.0,
+              13.5
+            ],
+            "sub_shot_content": "[PERSON_1] and [PERSON_2] stand intimately together, both looking directly at the camera with composed expressions."
+          },
+          {
+            "sub_shot_time": [
+              13.5,
+              14.97
+            ],
+            "sub_shot_content": "[PERSON_1]'s right hand rests securely on [PERSON_2]'s waist, while [PERSON_2] stands elegantly, highlighting the design of her sheer gown."
+          }
+        ],
+        "camera": {
+          "shot_type": "full shot",
+          "angle": "eye level",
+          "movement": "static"
+        },
+        "active_events": [
+          "MUSIC_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "PERSON_2",
+          "SCENE_1"
+        ]
+      }
+    ],
+    "shot_time": [
+      [
+        0.0,
+        3.0
+      ],
+      [
+        3.0,
+        6.0
+      ],
+      [
+        6.0,
+        9.0
+      ],
+      [
+        9.0,
+        12.0
+      ],
+      [
+        12.0,
+        14.97
+      ]
+    ]
+  },
+  "source_video_path": "LLaVA-Video-178K/0_30_s_youtube_v0_1/liwei_youtube_videos/videos/youtube_video_2024/ytb_mjSZAtYMbD0.mp4",
+  "video_path": "test/videos/000266.mp4"
+}

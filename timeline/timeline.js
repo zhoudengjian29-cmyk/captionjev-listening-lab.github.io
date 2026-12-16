@@ -1,6 +1,7 @@
 'use strict';
 
-const samples = window.samples;
+const samples = Object.assign(window.samples,window.avReview.samples);
+let view = 'both';
 const byId = id => document.getElementById(id);
 const audio = byId('audio');
 const video = byId('video');
@@ -9,9 +10,10 @@ let showPicture = true;
 let framePending = false;
 const seek = byId('seek');
 const groups = [
-  ['OmniCapBench', ['O4', 'O3']],
+  ['视听联合描述', ['V2','V1']],
+  ['OmniCapBench · 盲听', ['O4', 'O3']],
   ['LongCapBench', ['L1', 'L2']],
-  ['标签待核查', ['O1', 'O2']]
+  ['官方标签错配', ['O1', 'O2']]
 ];
 let key, sample, selected, playingFrame;
 let entries = [];
@@ -64,6 +66,7 @@ function makeEntry(row, column, level) {
   const description = '播放' + kind + ' ' + stamp.textContent;
   stamp.setAttribute('aria-label', description);
   heading.append(stamp, node('span', kind));
+  if (row.medium) heading.insertBefore(node('span',row.medium==='sound'?'声音':'画面','medium '+row.medium),heading.lastChild);
   article.append(heading, node('p', text));
   if (transcript) article.append(node('p', transcript, 'transcript'));
   if (attributes) {
@@ -80,6 +83,7 @@ function makeEntry(row, column, level) {
   }
   byId(column+'List').append(article);
   const bar = node('button');
+  bar.classList.toggle('sonic',row.medium==='sound');
   bar.title = description + ' · ' + text;
   bar.setAttribute('aria-label', description);
   bar.style.left = start / sample.duration * 100 + '%';
@@ -370,14 +374,92 @@ byId('compare').onclick = () => {
     L1:'旁白与音乐有多条重叠标注。参考事件的下标从 0 开始，跨越切点的台词只核对片段内的部分。',
     L2:'原音乐事件覆盖原轨 569.188 至 645.000 秒。这 20 秒位于音乐内部，只能比较覆盖和属性。',
   };
-  body.append(node('p', notes[key] || '按文件路径复核后，eval.jsonl 与 test/metadata.jsonl 的事件一致，视频校验值也与源仓库一致。音轨和抽帧画面支持彼此。该样本保留待查，不计入准确率。'));
+  body.append(node('p', sample.note || notes[key] || ''));
+  const evidence = window.avReview.audit[key];
+  const link = (url,title) => {const a=node('a',title); a.href=url; a.target='_blank'; a.rel='noopener';return a};
+  if (evidence) {
+    body.append(node('h3','源文件复核'),node('p','按完整路径匹配，两个官方清单中的三类标注逐项一致。重新下载的固定版本、当前公开版、站点和本地视频的 SHA-256 相同。官方标签与视频内容的冲突在上游发布文件中已存在。'));
+    body.append(node('p',evidence.extra,'proof'));
+    const d=node('div',undefined,'evidence');
+    d.append(node('p','上游条目 '+evidence.upstream_id),node('p','视频 SHA-256 '+evidence.sha));
+    const links=node('p',undefined,'proof');
+    links.append(link(evidence.url,'官方视频 ↗'),link(evidence.up,'上游说明 ↗'),link('./labels/download_audit.json','校验记录 ↗'));
+    if(key==='O1') links.append(link(evidence.url.replace('000012.mp4','000100.mp4'),'交叉样本 000100 ↗'));
+    body.append(d,links,node('p','现有证据不能确定具体错配环节。保留原标签，复核前不计入准确率。'));
+  }
+  if(sample.av)body.append(node('p','时间以片头为零点。标签摘述用于并排阅读，子镜头和声音的原文可在左栏展开。数值用于定位片段，不能用这两例估计整体表现。'));
   showDialog(key + ' · ' + sample.title, body);
+};
+
+function renderComparison(){
+  entries=[];
+  if (!sample.av){
+    renderRows('ref', sample.ref.events.map(reference));
+    renderRows('blind', sample.blind.map(([start,end,kind,text]) => ({start,end,kind,text})));
+    return;
+  }
+  const refs=[],ours=[];
+  const add=(rows,medium)=>rows.forEach(([start,end,kind,text])=>ours.push({start,end,kind,text,medium}));
+  if(view!=='sound'){
+    sample.shots.forEach((v,i)=>{
+      const [start,end]=v.time_range;
+      const attributes={'镜头衔接':v.shot_transfer};
+      v.visual_description.forEach((sub,j)=>{
+        attributes['#'+(j+1)+' · '+rangeText(...sub.sub_shot_time)]=sub.sub_shot_content;
+      });
+      attributes['关联声音']=v.active_events.map(x=>typeof x==='string'?x:JSON.stringify(x)).join(' / ')||'无';
+      refs.push({start,end,medium:'visual',kind:'镜头 '+(i+1),text:sample.visual[i],attributes});
+    });
+    add(sample.prediction.visual,'visual');
+  }
+  if(view!=='visual'){
+    sample.ref.events.forEach((e,i)=>{
+      const row=reference(e,i); row.medium='sound';
+      if(e.type==='music'||e.type==='sfx')row.transcript='';
+      refs.push(row);
+    });
+    add(sample.prediction.sound,'sound');
+  }
+  const sort=(a,b)=>a.start-b.start;
+  renderRows('ref',refs.sort(sort));
+  renderRows('blind',ours.sort(sort));
+  for(const el of byId('views').children)el.setAttribute('aria-pressed',String(el.dataset.view===view));
+}
+byId('views').onclick=event=>{
+  const el=event.target.closest('button');
+  if(!el||view===el.dataset.view)return;
+  view=el.dataset.view;
+  changeSelection(null);
+  renderComparison();
+  highlight(audio.currentTime,true);
+};
+byId('entities').onclick=()=>{
+  const root=node('div'),pair=node('div',undefined,'entityPair');
+  const left=node('div'),right=node('div');
+  left.append(node('h3','官方实体 · '+sample.entities.length+' 个'));
+  right.append(node('h3','独立观察'));
+  for(const [id,description] of sample.entities){
+    const p=node('p');p.append(node('small',id),document.createTextNode(description));left.append(p);
+  }
+  for(const text of sample.prediction.entities)right.append(node('p',text));
+  pair.append(left,right);
+  root.append(pair,node('p','左侧按原标的对象编号列出中文摘要，右侧按当时的观察分组。未给画外说话人强行指定画内身份。'));
+  showDialog(key+' · 人物、物体与场景',root);
 };
 
 function loadSample() {
   const id = location.hash.slice(1);
-  key = Object.hasOwn(samples, id) ? id : 'O4';
+  key = Object.hasOwn(samples, id) ? id : 'V2';
   sample = samples[key];
+  view = 'both';
+  if(window.avReview.audit[key])Object.assign(sample,window.avReview.audit[key]);
+  byId('avTools').hidden=!sample.av;
+  player.classList.toggle('avmode',Boolean(sample.av));
+  if(sample.av)showPicture=true;
+  document.querySelector('.pane.blind h3').textContent=sample.av?'独立视听描述':'盲听标注';
+  document.querySelector('.laneNames span+span').textContent=sample.av?'视听描述':'盲听标注';
+  byId('movieMode').textContent=sample.av?'实色表示画面，斜纹表示声音。两类标注可重叠。':'原视频画面与盲听录音同步播放';
+  if(byId('dialog').open)byId('dialog').close();
   const isLong = key.startsWith('L');
   const flagged = ['O1', 'O2'].includes(key);
   const dataset = isLong ? 'LongCapBench-TAC-Long' : 'OmniCapBench';
@@ -388,13 +470,20 @@ function loadSample() {
   for (const button of document.querySelectorAll('.sample')) {
     button.setAttribute('aria-current', String(button.dataset.id === key));
   }
-  byId('source').textContent = [key, dataset, source, flagged ? '标签待核查' : ''].filter(Boolean).join(' · ');
+  byId('source').textContent = [key, dataset, source, flagged ? '官方标签错配' : sample.av ? '视听联合描述' : '纯音频盲听'].filter(Boolean).join(' · ');
   byId('title').textContent = sample.title;
-  document.title = key + ' ' + sample.title + ' · 时间戳盲标对照 · CaptionJev';
+  document.title = key + ' ' + sample.title + ' · 音视频时间轴对照 · CaptionJev';
   byId('wav').download = key + '.wav';
   byId('json').download = key + '_reference.json';
   byId('wav').href = window.localAssets?.[key + '.wav'] || './audio/' + key + '.wav';
   byId('json').href = window.localAssets?.[key + '_reference.json'] || './labels/' + key + '_reference.json';
+  if(sample.av || flagged){
+    byId('json').download=key+'_full.json';
+    byId('json').href='./labels/'+key+'_full.json';
+  }
+  byId('json').textContent=(sample.av || flagged)?'完整原标 JSON ↓':'原始 JSON ↓';
+  byId('reset').textContent=sample.av?'从头播':'从头听';
+  byId('cutLabel').textContent=sample.av?'看重点':'重点复听';
   audio.src = byId('wav').href;
   audio.load();
   audio.playbackRate = Number(byId('speed').value);
@@ -413,9 +502,7 @@ function loadSample() {
     clips.append(button);
   }
   changeSelection(null);
-  entries = [];
-  renderRows('ref', sample.ref.events.map(reference));
-  renderRows('blind', sample.blind.map(([start,end,kind,text]) => ({start,end,kind,text})));
+  renderComparison();
   const media = {L1:'《私人订制》解说', L2:'《A Star Is Born》（1937）'};
   const credit = byId('provenance');
   credit.textContent = dataset + ' · ' + sample.ref.source + ' 第 ' + sample.ref.line_1based + ' 行 · ' +

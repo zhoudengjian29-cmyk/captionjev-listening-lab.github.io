@@ -4,23 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#112737">
-  <title>时间戳音频盲标对照 · CaptionJev</title>
-  <meta name="description" content="试听 OmniCapBench 和 LongCapBench 的 6 段音频，按时间对照原始标签和盲听记录。">
-  <link rel="stylesheet" href="./style.css">
+  <title>音视频时间轴对照 · CaptionJev</title>
+  <meta name="description" content="逐段核对 OmniCapBench 和 LongCapBench 的画面、声音与时间戳。2 条视听联合描述、6 条独立盲听记录。">
+  <link rel="stylesheet" href="./style.css?v=av3">
   <script defer src="./data.js"></script>
-  <script defer src="./timeline.js"></script>
+  <script defer src="./av.js?v=av3"></script>
+  <script defer src="./timeline.js?v=av3"></script>
 </head>
 <body>
   <header>
     <div class="wrap top">
       <div class="identity"><span class="symbol" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>CaptionJev</b></div>
-      <h1>时间戳音频盲标对照</h1>
+      <h1>音视频时间轴对照</h1>
       <button id="about" class="plain"><span class="info" aria-hidden="true">i</span> 数据与说明</button>
     </div>
   </header>
   <main class="wrap layout">
-    <nav aria-label="切换录音">
-      <div class="sideTitle"><h2>试听样本</h2><span>6 段</span></div>
+    <nav aria-label="切换样本">
+      <div class="sideTitle"><h2>选择样本</h2><span>8 条</span></div>
       <div id="menu"></div>
       <label class="compact">选择样本<select id="choose" aria-label="选择样本"></select></label>
     </nav>
@@ -33,11 +34,19 @@
           <a id="json" href="#" download>原始 JSON <span aria-hidden="true">↓</span></a>
         </div>
       </div>
+      <div class="switchrow" id="avTools" hidden>
+        <div id="views" role="group" aria-label="对照内容">
+          <button data-view="both" aria-pressed="true">画面与声音</button>
+          <button data-view="visual" aria-pressed="false">只看画面标注</button>
+          <button data-view="sound" aria-pressed="false">只看声音标注</button>
+        </div>
+        <button class="plain" id="entities">人物与场景 ↗</button>
+      </div>
       <div class="player" id="player">
         <audio id="audio" preload="metadata"></audio>
         <div id="picture" hidden>
           <video id="video" muted playsinline preload="auto" aria-label="原视频画面"></video>
-          <button id="videoPlay" aria-label="播放或暂停原视频与盲听音轨"></button>
+          <button id="videoPlay" aria-label="播放或暂停视频与音轨"></button>
           <button id="expand" aria-label="放大画面" title="放大或还原画面">放大</button>
           <span id="videoStatus" role="status"></span>
         </div>
@@ -68,13 +77,13 @@
         </div>
         <div id="videoTools" hidden>
           <button id="showVideo" class="light" aria-pressed="true">隐藏画面</button>
-          <span>原视频画面与盲听录音同步播放</span>
+          <span><span id="movieMode">画面与原片音轨同步播放</span></span>
         </div>
       </div>
       <div class="finding">
         <p id="focus"></p><button class="plain" id="compare">详细对照 <span aria-hidden="true">↗</span></button>
       </div>
-      <div class="listTools"><span>点击时间段可单独复听，重叠事件会同时高亮。</span>
+      <div class="listTools"><span id="listHint">点击时间段可单独播放，重叠事件会同时高亮。</span>
         <label><input type="checkbox" id="follow" checked> 跟随播放</label>
       </div>
       <div class="columns">
@@ -89,12 +98,16 @@
     <div id="modalBody"></div>
   </dialog>
   <template id="method">
-    <p>2026 年 12 月 16 日，先听音频，结合波形能量记录边界并保存盲听稿，再核对数据集的参考事件。由 Codex 会话直接听录音，未调用外部语音识别。结果限于这六段录音，不能外推整个基准的准确率。</p>
+    <h3>视听联合描述 · V1 与 V2</h3>
+    <p>先看片、听音并保存独立描述，再查看官方标注。使用 Codex 会话结合视频采样帧、原片音轨和切镜检测完成。CaptionJev 是此演示页的名称，本页不代表 CaptionJev 或特定 API 型号的实测成绩。</p>
+    <p>左边将官方镜头和声音事件按开始时间合并，中文为摘述。展开可核对英文原文。右边按画面变化与声音分别分段，允许重叠。“人物与场景”给出跨镜头对象。片段数量不同不能直接当成错误数。<a href="./labels/av_predictions.json">查看对照前保存的视听稿</a></p>
+    <h3>纯听音频 · O1–O4、L1–L2</h3>
+    <p>2026 年 12 月 16 日，先听音频，结合波形能量记录边界并保存盲听稿，再核对数据集的参考事件。由 Codex 会话直接听录音，未调用外部语音识别。盲听结果限于这六段录音，不能外推整个基准的准确率。</p>
     <h3>时间与复听</h3>
     <p>时间从每段录音的开头算起，单位为秒。点波形可定位，点事件色条或时间段可单独播放。打开循环可反复听选段，取消选段后可连续听完整录音。空格键控制播放与暂停。</p>
-    <p>深色面板里的两条时间轴分别显示原始标签和盲听标注，同一轨道内分层表示事件重叠。原始标签栏的中文概括来自对照文档，原文和全部字段可在单条事件下展开或下载 JSON 核对。时间显示精度不代表标注准确度。</p>
+    <p>深色面板里的两条时间轴分别显示原始标签和独立标注，同一轨道内分层表示事件重叠。原始标签栏的中文概括来自对照文档，原文和全部字段可在单条事件下展开或下载 JSON 核对。时间显示精度不代表标注准确度。</p>
     <h3>数据与来源</h3>
-    <p><a href="https://huggingface.co/datasets/OmniCapBench/OmniCapBench" target="_blank" rel="noopener">OmniCapBench</a> 使用 eval.jsonl 的 mtss_caption.events。O1、O2 的音轨与画面相符，但和文件对应的事件描述存在冲突，两条均保留待核查。<a href="https://openreview.net/forum?id=WgEmdr50mC" target="_blank" rel="noopener">Yang 等，OmniCapBench</a></p>
+    <p><a href="https://huggingface.co/datasets/OmniCapBench/OmniCapBench" target="_blank" rel="noopener">OmniCapBench</a> 的 V1、V2 对照 references、shots、events 三类标注。O1–O4 只比较 events。O1、O2 与发布标签存在内容冲突，详见各自的核查记录。<a href="https://openreview.net/forum?id=WgEmdr50mC" target="_blank" rel="noopener">Yang 等，OmniCapBench</a></p>
     <p><a href="https://huggingface.co/datasets/JinchuanTian/LongCapBench-TAC-Long" target="_blank" rel="noopener">LongCapBench-TAC-Long</a> 使用 references.jsonl 的人工参考，选取两条音轨的第 600 至 620 秒。时间轴只绘制落入片段的部分，属性里保留原轨时间和完整转写。L2 使用当时盲听的版本，与最终核验的切片仅有一个采样点相差一个 PCM16 量化单位。</p>
     <p><a href="https://arxiv.org/abs/2611.11125" target="_blank" rel="noopener">LongCap 论文</a> · <a href="./labels/Apache-2.0.txt" target="_blank" rel="noopener">LongCapBench 标注许可 Apache 2.0</a>。原始媒体权利归各自权利人所有。</p>
   </template>

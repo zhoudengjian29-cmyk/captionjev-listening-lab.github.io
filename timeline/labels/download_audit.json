@@ -1,0 +1,24 @@
+{
+  "test/videos/000012.mp4": {
+    "release": "047abd8e521afb21761173cf599275ae398514ac5cdff895def605aac4259efb",
+    "latest": "047abd8e521afb21761173cf599275ae398514ac5cdff895def605aac4259efb",
+    "web": "047abd8e521afb21761173cf599275ae398514ac5cdff895def605aac4259efb",
+    "local": "047abd8e521afb21761173cf599275ae398514ac5cdff895def605aac4259efb"
+  },
+  "test/videos/000026.mp4": {
+    "release": "e30749e5523be3ff3358f1ff792c7e5c856c3dda003cba344db5700f407b4c78",
+    "latest": "e30749e5523be3ff3358f1ff792c7e5c856c3dda003cba344db5700f407b4c78",
+    "web": "e30749e5523be3ff3358f1ff792c7e5c856c3dda003cba344db5700f407b4c78",
+    "local": "e30749e5523be3ff3358f1ff792c7e5c856c3dda003cba344db5700f407b4c78"
+  },
+  "eval.jsonl": {
+    "release": "22447d44ad954901bd10666736deaaddc55907c11bbe93de8c52542a2cd64783",
+    "latest": "22447d44ad954901bd10666736deaaddc55907c11bbe93de8c52542a2cd64783",
+    "local": "22447d44ad954901bd10666736deaaddc55907c11bbe93de8c52542a2cd64783"
+  },
+  "test/metadata.jsonl": {
+    "release": "48d60a85fde8caa4bcd2d7706e417e8889ac00c0da4ae471b2b97a8166945a28",
+    "latest": "48d60a85fde8caa4bcd2d7706e417e8889ac00c0da4ae471b2b97a8166945a28",
+    "local": "48d60a85fde8caa4bcd2d7706e417e8889ac00c0da4ae471b2b97a8166945a28"
+  }
+}

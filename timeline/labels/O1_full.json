@@ -1,0 +1,362 @@
+{
+  "duration_sec": 15.015,
+  "duration_bucket": "<1min",
+  "num_shots": 5,
+  "num_events": 3,
+  "num_main_characters": 1,
+  "num_main_scenes": 1,
+  "shots_per_min": 19.98,
+  "events_per_min": 11.99,
+  "persons_per_min": 4.0,
+  "scenes_per_min": 4.0,
+  "category_l1": "Howto & Style",
+  "category_l2": "Cooking & Recipe",
+  "dataset": "LLaVA-Video-178K",
+  "shot_time": [
+    [
+      0.0,
+      0.83
+    ],
+    [
+      0.83,
+      6.27
+    ],
+    [
+      6.27,
+      9.08
+    ],
+    [
+      9.08,
+      13.05
+    ],
+    [
+      13.05,
+      15.02
+    ]
+  ],
+  "mtss_caption": {
+    "references": [
+      {
+        "ref_id": "PERSON_1",
+        "type": "person",
+        "semantic_description": "A person preparing a meat dish in the kitchen.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A person with fair skin and light pink nails. Most of their face is out of frame, but a strand of black hair can be seen falling over their shoulder. They are wearing a light beige short-sleeved shirt with narrow horizontal stripes.",
+            "timestamp": "12.5"
+          },
+          "attributes": {
+            "clothing": "Light-colored short-sleeved shirt with horizontal stripes",
+            "hairstyle": "Dark hair",
+            "accessories": "none"
+          }
+        }
+      },
+      {
+        "ref_id": "OBJECT_1",
+        "type": "object",
+        "semantic_description": "A large glass mixing bowl containing raw meat and vegetables, resting on a wooden cutting board.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A large, transparent, round glass mixing bowl filled with thinly sliced red meat, white onion slices, julienned green onions, and sesame seeds.",
+            "timestamp": "0.5"
+          },
+          "attributes": {}
+        }
+      },
+      {
+        "ref_id": "SCENE_1",
+        "type": "scene",
+        "semantic_description": "A kitchen counter where the food preparation takes place.",
+        "appearance_anchor": {
+          "id_features": {
+            "detail_description": "A brightly lit kitchen scene, with a rectangular wooden cutting board placed on a spotted countertop. The kitchen elements in the background are rendered with a soft, blurred effect.",
+            "timestamp": ""
+          },
+          "attributes": {}
+        }
+      }
+    ],
+    "events": [
+      {
+        "event_id": "DIALOGUE_1",
+        "type": "dialogue",
+        "time_range": [
+          0.0,
+          4.0
+        ],
+        "content": {
+          "speaker": "an off-screen female narrator",
+          "line": "seeds. And mix everything well with your hands.",
+          "description": "An off-screen female narrator provides an instructional voiceover in English, delivering the recipe steps with a clear, friendly, and encouraging tone at a moderate, steady pace."
+        }
+      },
+      {
+        "event_id": "SFX_1",
+        "type": "sfx",
+        "time_range": [
+          1.8,
+          14.0
+        ],
+        "content": {
+          "description": "Continuous food preparation sounds, primarily featuring wet, squishing, and mixing noises as raw meat and vegetables are tossed by hand, followed by the crisp crinkling and stretching sounds of plastic wrap being pulled tightly over a glass bowl."
+        }
+      },
+      {
+        "event_id": "DIALOGUE_2",
+        "type": "dialogue",
+        "time_range": [
+          12.0,
+          14.0
+        ],
+        "content": {
+          "speaker": "an off-screen female narrator",
+          "line": "This is your easy marin",
+          "description": "The off-screen female narrator continues her instructional voiceover in English, speaking in a bright, cheerful, and clear tone at a normal pace as she introduces the prepared dish."
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot_id": "shot_1",
+        "time_range": [
+          0.0,
+          0.83
+        ],
+        "shot_transfer": "Opening shot revealing [OBJECT_1] resting on [SCENE_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              0.0,
+              0.83
+            ],
+            "sub_shot_content": "[SCENE_1] shows a medium close-up shot with natural and bright lighting. The image depicts a wooden cutting board with spots on its surface."
+          },
+          {
+            "sub_shot_time": [
+              0.0,
+              0.8
+            ],
+            "sub_shot_content": "[PERSON_1]'s right-hand fingernails are painted light pink as she tilts a small transparent container to pour white sesame seeds into [OBJECT_1], allowing them to scatter over the raw meat and chopped onions."
+          }
+        ],
+        "camera": {
+          "shot_type": "medium close-up",
+          "angle": "high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_2",
+        "time_range": [
+          0.83,
+          6.27
+        ],
+        "shot_transfer": "Hard cut to a slightly wider and lower angle, showing more of [PERSON_1]'s torso behind [OBJECT_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              0.83,
+              6.27
+            ],
+            "sub_shot_content": "[SCENE_1] The striped shirt of [PERSON_1] is visible in the frame, positioned behind [OBJECT_1]."
+          },
+          {
+            "sub_shot_time": [
+              0.9,
+              1.2
+            ],
+            "sub_shot_content": "[PERSON_1]'s right hand finishes sprinkling the sesame seeds and moves up and out of the top of the frame."
+          },
+          {
+            "sub_shot_time": [
+              1.2,
+              2.0
+            ],
+            "sub_shot_content": "[PERSON_1] lowers both bare hands, fingers spread wide, into the center of [OBJECT_1], pressing down into the ingredients."
+          },
+          {
+            "sub_shot_time": [
+              2.0,
+              6.2
+            ],
+            "sub_shot_content": "[PERSON_1] uses both hands to squeeze and fold the thinly sliced meat, white onions, and green onions, thoroughly mixing the ingredients together inside [OBJECT_1]."
+          }
+        ],
+        "camera": {
+          "shot_type": "medium close-up",
+          "angle": "slightly high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "DIALOGUE_1",
+          "SFX_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_3",
+        "time_range": [
+          6.27,
+          9.08
+        ],
+        "shot_transfer": "Hard cut to a close-up focusing tightly on the ingredients inside [OBJECT_1].",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              6.27,
+              9.08
+            ],
+            "sub_shot_content": "[SCENE_1], tightly framed on the interior of [OBJECT_1] to highlight the textured, glossy mixture of meat and vegetables."
+          },
+          {
+            "sub_shot_time": [
+              6.3,
+              9.0
+            ],
+            "sub_shot_content": "[PERSON_1]'s fingers separate the raw meat and onions, pulling the sticky mixture upwards before squeezing it back into the center of [OBJECT_1]."
+          }
+        ],
+        "camera": {
+          "shot_type": "close-up",
+          "angle": "high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "SFX_1"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_4",
+        "time_range": [
+          9.08,
+          13.05
+        ],
+        "shot_transfer": "Suddenly switching to a wider medium close-up of [PERSON_1] mixing [OBJECT_1] into the scene.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              9.08,
+              13.05
+            ],
+            "sub_shot_content": "[SCENE_1] The view shifts back to a medium close-up, showing [PERSON_1]'s hands and [OBJECT_1] placed on the wooden board."
+          },
+          {
+            "sub_shot_time": [
+              9.1,
+              11.5
+            ],
+            "sub_shot_content": "[PERSON_1] continues to toss and knead the glossy, marinated meat and vegetables with both hands, turning the mixture over inside [OBJECT_1]."
+          },
+          {
+            "sub_shot_time": [
+              11.5,
+              12.5
+            ],
+            "sub_shot_content": "[PERSON_1] Gently presses and manipulates the mixed ingredients, placing them at the bottom of [OBJECT_1], before removing their hands."
+          },
+          {
+            "sub_shot_time": [
+              12.5,
+              13.0
+            ],
+            "sub_shot_content": "[PERSON_1] lightly rubs their fingertips together, dropping any loose bits of food back into [OBJECT_1], then moves their hands away."
+          }
+        ],
+        "camera": {
+          "shot_type": "medium close-up",
+          "angle": "slightly high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "SFX_1",
+          "DIALOGUE_2"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "SCENE_1"
+        ]
+      },
+      {
+        "shot_id": "shot_5",
+        "time_range": [
+          13.05,
+          15.02
+        ],
+        "shot_transfer": "Suddenly, the scene shifts to [PERSON_1] covering [OBJECT_1] with plastic wrap.",
+        "visual_description": [
+          {
+            "sub_shot_time": [
+              13.05,
+              15.02
+            ],
+            "sub_shot_content": "[SCENE_1] is a medium close-up shot focusing on [OBJECT_1], which is sitting firmly on the cutting board."
+          },
+          {
+            "sub_shot_time": [
+              13.1,
+              15.0
+            ],
+            "sub_shot_content": "[PERSON_1] holds the edges of a taut sheet of clear plastic wrap with both hands, stretching it downwards tightly over the rim of [OBJECT_1] to seal the bowl."
+          }
+        ],
+        "camera": {
+          "shot_type": "medium close-up",
+          "angle": "slightly high angle",
+          "movement": "static"
+        },
+        "active_events": [
+          "SFX_1",
+          "DIALOGUE_2"
+        ],
+        "references_in_shot": [
+          "PERSON_1",
+          "OBJECT_1",
+          "SCENE_1"
+        ]
+      }
+    ],
+    "shot_time": [
+      [
+        0.0,
+        0.83
+      ],
+      [
+        0.83,
+        6.27
+      ],
+      [
+        6.27,
+        9.08
+      ],
+      [
+        9.08,
+        13.05
+      ],
+      [
+        13.05,
+        15.02
+      ]
+    ]
+  },
+  "source_video_path": "LLaVA-Video-178K/0_30_s_academic_v0_1/academic_source/youcook2/225/cwsDQ7M5OTI/split_4.mp4",
+  "video_path": "test/videos/000012.mp4"
+}
